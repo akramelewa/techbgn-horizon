@@ -1,16 +1,25 @@
 {
   "ai": {
-    "provider": "gemini",
-    "model": "gemini-flash-latest",
-    "api_key_env": "GOOGLE_API_KEY",
     "temperature": 0.3,
     "max_tokens": 4096,
-    "throttle_sec": 5,
+    "throttle_sec": 2,
     "languages": [
       "en"
     ],
     "analysis_concurrency": 1,
-    "enrichment_concurrency": 1
+    "enrichment_concurrency": 1,
+    "models": [
+      {
+        "provider": "gemini",
+        "model": "gemini-flash-latest",
+        "api_key_env": "GOOGLE_API_KEY"
+      },
+      {
+        "provider": "gemini",
+        "model": "gemini-flash-lite-latest",
+        "api_key_env": "GOOGLE_API_KEY"
+      }
+    ]
   },
   "processing": {
     "profiles_dir": "profiles",
@@ -97,96 +106,24 @@
       }
     ],
     "reddit": {
-      "enabled": true,
-      "subreddits": [
-        {
-          "subreddit": "technology",
-          "enabled": true,
-          "sort": "top",
-          "time_filter": "day",
-          "fetch_limit": 8,
-          "min_score": 800,
-          "profile": "tech-news"
-        },
-        {
-          "subreddit": "apple",
-          "enabled": true,
-          "sort": "top",
-          "time_filter": "day",
-          "fetch_limit": 8,
-          "min_score": 400,
-          "profile": "tech-news"
-        },
-        {
-          "subreddit": "Android",
-          "enabled": true,
-          "sort": "top",
-          "time_filter": "day",
-          "fetch_limit": 8,
-          "min_score": 300,
-          "profile": "tech-news"
-        },
-        {
-          "subreddit": "cybersecurity",
-          "enabled": true,
-          "sort": "top",
-          "time_filter": "day",
-          "fetch_limit": 8,
-          "min_score": 150,
-          "profile": "tech-news"
-        },
-        {
-          "subreddit": "OpenAI",
-          "enabled": true,
-          "sort": "top",
-          "time_filter": "day",
-          "fetch_limit": 8,
-          "min_score": 300,
-          "profile": "tech-news"
-        },
-        {
-          "subreddit": "artificial",
-          "enabled": true,
-          "sort": "top",
-          "time_filter": "day",
-          "fetch_limit": 8,
-          "min_score": 200,
-          "profile": "tech-news"
-        },
-        {
-          "subreddit": "gadgets",
-          "enabled": true,
-          "sort": "top",
-          "time_filter": "day",
-          "fetch_limit": 8,
-          "min_score": 300,
-          "profile": "tech-news"
-        },
-        {
-          "subreddit": "Windows11",
-          "enabled": true,
-          "sort": "top",
-          "time_filter": "day",
-          "fetch_limit": 8,
-          "min_score": 150,
-          "profile": "tech-news"
-        },
-        {
-          "subreddit": "samsung",
-          "enabled": true,
-          "sort": "top",
-          "time_filter": "day",
-          "fetch_limit": 8,
-          "min_score": 150,
-          "profile": "tech-news"
-        }
-      ],
+      "enabled": false,
+      "subreddits": [],
       "users": [],
-      "fetch_comments": 3
+      "fetch_comments": 0
     },
     "telegram": {
       "enabled": false,
       "channels": []
+    },
+    "google_news": {
+      "enabled": true,
+      "query": "technology OR smartphone OR \"artificial intelligence\" OR cybersecurity",
+      "language": "en",
+      "country": "US",
+      "ceid": null,
+      "max_results": 40,
+      "category": "news",
+      "profile": "tech-news"
     }
   }
 }

@@ -2,7 +2,7 @@
   "ai": {
     "temperature": 0.3,
     "max_tokens": 4096,
-    "throttle_sec": 2,
+    "throttle_sec": 6.5,
     "languages": [
       "en"
     ],
@@ -10,9 +10,22 @@
     "enrichment_concurrency": 1,
     "models": [
       {
-        "provider": "gemini",
-        "model": "gemini-flash-latest",
-        "api_key_env": "GOOGLE_API_KEY"
+        "provider": "openai",
+        "model": "openai/gpt-oss-120b",
+        "base_url": "https://api.groq.com/openai/v1",
+        "api_key_env": "GROQ_API_KEY"
+      },
+      {
+        "provider": "openai",
+        "model": "openai/gpt-oss-20b",
+        "base_url": "https://api.groq.com/openai/v1",
+        "api_key_env": "GROQ_API_KEY"
+      },
+      {
+        "provider": "openai",
+        "model": "llama-3.1-8b-instant",
+        "base_url": "https://api.groq.com/openai/v1",
+        "api_key_env": "GROQ_API_KEY"
       },
       {
         "provider": "gemini",
@@ -38,7 +51,7 @@
     "time_window_hours": 24
   },
   "digest": {
-    "max_items": 12,
+    "max_items": 10,
     "profile_order": [
       "tech-news"
     ],
@@ -92,7 +105,7 @@
     "github": [],
     "hackernews": {
       "enabled": true,
-      "fetch_top_stories": 40,
+      "fetch_top_stories": 30,
       "min_score": 150,
       "profile": "tech-news"
     },
@@ -121,7 +134,7 @@
       "language": "en",
       "country": "US",
       "ceid": null,
-      "max_results": 40,
+      "max_results": 25,
       "category": "news",
       "profile": "tech-news"
     }

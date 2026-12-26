@@ -109,6 +109,12 @@ class HorizonOrchestrator:
             selected = await self.select_digest_items(analyzed_items)
             summary.add("Selection", f"{len(selected.items):,} selected")
             self._print_selection(selected.items)
+            try:
+                from .services.topics_export import export_topics
+                topics_path = export_topics(selected.items, self.storage.data_dir, report.total_fetched)
+                self.console.print(f"Saved topics for Techbgn to: {topics_path}\n", markup=False)
+            except Exception as exc:  # never block the digest
+                self.console.print(f"Failed to export topics: {exc}\n", style="yellow", markup=False)
             enrichment = await self.enrich_items(selected.items)
             summary.batch("Enrichment", enrichment.succeeded_count, len(selected.items))
             if enrichment.status == "failure":

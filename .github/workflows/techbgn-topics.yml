@@ -42,6 +42,7 @@ jobs:
       - name: Run Horizon
         continue-on-error: true
         env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
         run: uv run horizon --hours 24
 

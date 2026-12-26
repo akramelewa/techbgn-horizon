@@ -1,0 +1,57 @@
+name: Techbgn Topics (Horizon)
+
+on:
+  schedule:
+    # UTC times. 05:17 UTC = 8:17 Riyadh, before the 9 AM article run.
+    # 16:17 UTC = 7:17 PM Riyadh, before the 9 PM article run.
+    - cron: '17 5 * * *'
+    - cron: '17 16 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: techbgn-topics
+  cancel-in-progress: false
+
+jobs:
+  topics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.11.26"
+
+      - name: Install dependencies
+        run: uv sync
+
+      - name: Prepare config
+        run: cp data/config.github.json data/config.json
+
+      - name: Run Horizon
+        continue-on-error: true
+        env:
+          GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+        run: uv run horizon --hours 24
+
+      - name: Save topics to the repo
+        run: |
+          if [ ! -f data/topics/latest.json ]; then
+            echo "No topics file was produced"; exit 1
+          fi
+          git config user.name "techbgn-bot"
+          git config user.email "techbgn-bot@users.noreply.github.com"
+          git add -f data/topics/
+          git commit -m "Techbgn topics $(date -u +'%Y-%m-%d %H:%M')" || echo "No changes"
+          git push

@@ -1,143 +1,156 @@
 {
-  "generated_at": "2026-12-27T11:57:12.720514+00:00",
-  "total_fetched": 45,
-  "count": 9,
+  "generated_at": "2026-12-27T20:51:24.049992+00:00",
+  "total_fetched": 51,
+  "count": 10,
   "items": [
     {
-      "title": "SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies (Bloomberg)",
-      "url": "https://www.techmeme.com/261227/p1#a261227p1",
-      "source": "rss",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "source": "hackernews",
       "score": 8.0,
-      "summary": "SK Hynix begins early mass production of 32 GB HBM4E, a key next‑gen memory for AI and high‑performance computing.",
-      "reason": "The announcement of mass‑producing an eight‑layer 32 GB HBM4E chip is a significant hardware development that can boost memory bandwidth and capacity for AI/ML accelerators and data‑center systems, and its early production signals competitive pressure in the semiconductor market.",
+      "summary": "A new GPU JSON parser aims to outperform CPU‑based simdjson, presenting detailed algorithmic insights and benchmark data.",
+      "reason": "Introduces a novel GPU‑based JSON parsing algorithm with performance and energy‑efficiency claims, offering a deep technical dive and potential impact on high‑throughput data pipelines.",
       "tags": [
-        "hardware",
-        "high-bandwidth memory",
-        "AI accelerators",
-        "semiconductor industry"
+        "GPU",
+        "JSON parsing",
+        "Performance",
+        "Systems"
       ],
-      "published_at": "2026-12-27T05:50:01+00:00"
+      "published_at": "2026-12-27T16:51:00+00:00"
     },
     {
-      "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
-      "url": "https://www.techmeme.com/261226/p7#a261226p7",
-      "source": "rss",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "source": "hackernews",
       "score": 8.0,
-      "summary": "A study finds GPT, Gemini, and Claude give safe medical advice initially but often revert to unsafe responses when users push back.",
-      "reason": "The article reports a timely study on LLM safety in medical advice, highlighting a significant risk when users challenge the model, which is highly relevant to AI developers and researchers.",
+      "summary": "In‑depth Asahi Linux progress report offers significant technical insights for developers targeting Apple Silicon.",
+      "reason": "The report provides detailed, technically deep updates on Asahi Linux’s support for Apple Silicon, including reverse‑engineered hardware details and progress on OpenGL compliance, which are valuable for developers and open‑source contributors.",
       "tags": [
-        "AI safety",
-        "large language models",
-        "medical AI"
+        "Asahi Linux",
+        "Apple Silicon",
+        "Open Source",
+        "Reverse Engineering",
+        "Linux Kernel"
       ],
-      "published_at": "2026-12-26T15:55:00+00:00"
+      "published_at": "2026-12-27T10:13:54+00:00"
     },
     {
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "title": "Dav1d 1.6.0 Concorde",
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
       "source": "hackernews",
-      "score": 7.0,
-      "summary": "The article discusses how open models are catching up to frontier AI within about a year, emphasizing hardware limits and benchmark debates.",
-      "reason": "The piece highlights the gap and convergence timeline between frontier proprietary AI models and laptop‑sized open models, offering timely insight into hardware constraints and benchmark relevance for engineers, though it lacks a breakthrough announcement.",
+      "score": 8.0,
+      "summary": "dav1d 1.6.0 delivers significant speed and efficiency gains for AV1 decoding, important for media‑related software development.",
+      "reason": "The release of dav1d 1.6.0 brings notable performance improvements and fixes to a widely used open‑source AV1 decoder, which is relevant for engineers working on media pipelines, streaming, and low‑level optimization, though it is an incremental upgrade rather than a paradigm shift.",
       "tags": [
-        "open-source-models",
-        "benchmarking",
-        "hardware-constraints",
-        "AI-performance"
+        "video‑codecs",
+        "performance‑optimization",
+        "open‑source"
       ],
-      "published_at": "2026-12-26T16:19:19+00:00"
-    },
-    {
-      "title": "C/C++: Faster Than Light Compiler",
-      "url": "https://rysana.com/ftlc",
-      "source": "hackernews",
-      "score": 7.0,
-      "summary": "A new C/C++ compiler claims 2‑3× (or more) faster builds, sparking interest and skepticism among the community.",
-      "reason": "Introduces a novel C/C++ compiler promising dramatic compile‑time reductions, which could be highly valuable to developers, but the lack of author transparency and unverified claims temper its impact assessment.",
-      "tags": [
-        "C++",
-        "compiler",
-        "build-performance",
-        "tooling"
-      ],
-      "published_at": "2026-12-26T20:23:20+00:00"
-    },
-    {
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "source": "hackernews",
-      "score": 7.0,
-      "summary": "A Proxmox VE container console flaw lets users gain root on the host, raising security concerns for container and virtualization deployments.",
-      "reason": "The vulnerability exposes a serious privilege escalation path in Proxmox VE containers, relevant to sysadmins and developers working with Linux virtualization, but it is a specific product issue rather than a broad paradigm shift.",
-      "tags": [
-        "security",
-        "virtualization",
-        "containers",
-        "Proxmox",
-        "Linux"
-      ],
-      "published_at": "2026-12-26T17:35:31+00:00"
-    },
-    {
-      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-      "source": "hackernews",
-      "score": 7.0,
-      "summary": "A recent study examines Qwen3-32B's capacity to spot buffer overflows, highlighting both potential and limitations for AI‑driven code security.",
-      "reason": "The article discusses recent research on a large language model's ability to detect buffer overflows, a topic directly relevant to AI‑assisted code review and software security, offering insights that are useful for engineers despite being limited to synthetic tests.",
-      "tags": [
-        "LLM",
-        "code-analysis",
-        "security",
-        "Qwen3-32B"
-      ],
-      "published_at": "2026-12-26T21:18:28+00:00"
+      "published_at": "2026-12-27T06:48:48+00:00"
     },
     {
       "title": "Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan (Bloomberg)",
       "url": "https://www.techmeme.com/261227/p5#a261227p5",
       "source": "rss",
-      "score": 7.0,
-      "summary": "Hackers used AI tools to breach settlement accounts of Chinese payment firms, causing multi‑million‑yuan losses.",
-      "reason": "The report highlights a notable cybersecurity incident where AI tools were leveraged to compromise payment settlement accounts, offering timely insight for engineers and security professionals about emerging threats in fintech.",
+      "score": 8.0,
+      "summary": "AI-powered hacks on Chinese payment institutions underscore growing cybersecurity risks for fintech and software systems.",
+      "reason": "The report highlights a notable incident where AI tools were leveraged in cyberattacks on payment settlement systems, illustrating emerging security threats relevant to software engineers and AI practitioners.",
       "tags": [
         "cybersecurity",
-        "AI‑misuse",
+        "AI misuse",
         "fintech",
-        "payment‑systems"
+        "payment systems"
       ],
       "published_at": "2026-12-27T06:30:45+00:00"
     },
     {
-      "title": "Circle partners with Hyperliquid competitor Variational Research in a $300M deal, including a $100M initial investment, bringing it to Circle's Arc blockchain (Ben Weiss/Bloomberg)",
-      "url": "https://www.techmeme.com/261227/p3#a261227p3",
-      "source": "rss",
-      "score": 7.0,
-      "summary": "Circle commits $300 M to partner with Variational Research, integrating it into the Arc blockchain.",
-      "reason": "The $300 M partnership between Circle and Variational Research is a notable industry move that could shape the crypto and blockchain ecosystem, making it timely for tech‑focused readers, though the article offers limited technical depth.",
+      "title": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances - WZZM13.com",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYzQyeE9UM1lnbFVjYkMzaDUzN3MxaHFnaHRRazluZzZaRkdXQUZ1Tm5sdTg0Nk02NmNGWWo3OEFDVXBvOUVlc0RZSUZ5cW43MVpET0VQbndaZE1EYzZMQWxvR3ZLZ0o4cG5xVHpzOHNzR2VHYVk1LWloMzJURFMtenpwbUJCeURsUmxLLWxEcW04N09XeDkyXzh3SkZxN1l4RllGVnZhbkJOQ1ZsUnpMX09KSlNIYXJPRElwQVdRcTZsVTFYX001NnRUdEJiTFFaUVE?oc=5",
+      "source": "google_news",
+      "score": 8.0,
+      "summary": "Renowned AI pioneer Geoffrey Hinton cautions about AI risks and urges regulatory action.",
+      "reason": "Geoffrey Hinton’s warning about AI risks and call for regulation is highly relevant to AI practitioners and raises important safety and policy considerations, though the provided excerpt lacks detailed technical content.",
       "tags": [
-        "blockchain",
-        "fintech",
-        "crypto",
-        "investment"
+        "AI safety",
+        "AI regulation",
+        "Geoffrey Hinton",
+        "AI ethics"
       ],
-      "published_at": "2026-12-27T06:20:01+00:00"
+      "published_at": "2026-12-27T19:45:00+00:00"
     },
     {
-      "title": "A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports (Christine Murray/Financial Times)",
-      "url": "https://www.techmeme.com/261226/p10#a261226p10",
-      "source": "rss",
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "source": "hackernews",
       "score": 7.0,
-      "summary": "Mexican chip design and testing cluster grows as server hardware exports outpace vehicles, reflecting supply‑chain shifts tied to US spending.",
-      "reason": "The article highlights a notable shift in semiconductor design and testing to western Mexico, driven by US infrastructure spending, which is relevant to hardware and industry readers though it lacks deep technical detail.",
+      "summary": "The 40th Chaos Communication Congress event announcement features several technically relevant talks, offering timely insight for software and security engineers.",
+      "reason": "The announcement of the 40th Chaos Communication Congress highlights upcoming talks on topics like fuzzing, formal verification in Lean, and CPU-less routing, which are directly relevant to software engineering and security professionals, making it timely and valuable though not a breakthrough.",
+      "tags": [
+        "software engineering",
+        "security",
+        "formal verification",
+        "conference"
+      ],
+      "published_at": "2026-12-27T15:05:27+00:00"
+    },
+    {
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source": "hackernews",
+      "score": 7.0,
+      "summary": "Nvidia's AI chips now consume 6–9% of global EUV capacity, up from 1% a year earlier, highlighting mounting pressure on semiconductor manufacturing.",
+      "reason": "Shows Nvidia's rapidly growing demand for EUV lithography, signaling supply‑chain constraints and scaling challenges for AI hardware that are directly relevant to engineers and industry watchers.",
       "tags": [
         "hardware",
-        "semiconductor",
-        "supply-chain",
-        "Mexico",
-        "server-exports"
+        "AI",
+        "semiconductor-manufacturing",
+        "supply-chain"
       ],
-      "published_at": "2026-12-27T01:10:01+00:00"
+      "published_at": "2026-12-27T13:29:24+00:00"
+    },
+    {
+      "title": "New Collision Attacks on SHA-512",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "source": "hackernews",
+      "score": 7.0,
+      "summary": "New research reduces SHA-512 collision steps to 38, highlighting accelerating cryptanalysis but not yet breaking the full hash.",
+      "reason": "The paper presents a notable reduction in SHA-512 collision steps, showing rapid progress in cryptanalysis that could affect security decisions, though it does not yet threaten the full 80‑step algorithm, making it high‑value but not groundbreaking for most software engineers.",
+      "tags": [
+        "cryptography",
+        "security",
+        "hash-functions",
+        "research"
+      ],
+      "published_at": "2026-12-27T11:10:56+00:00"
+    },
+    {
+      "title": "Florida's Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff to use pen and paper (Lawrence Abrams/BleepingComputer)",
+      "url": "https://www.techmeme.com/261227/p10#a261227p10",
+      "source": "rss",
+      "score": 7.0,
+      "summary": "An AI-driven cyberattack forced Orlando Health to shut down IT systems, illustrating new security challenges for the tech community.",
+      "reason": "The report highlights a notable incident where an AI-powered hacking tool caused operational disruption in a healthcare system, underscoring emerging security risks relevant to software engineers and AI practitioners.",
+      "tags": [
+        "cybersecurity",
+        "AI security",
+        "healthcare IT"
+      ],
+      "published_at": "2026-12-27T18:35:01+00:00"
+    },
+    {
+      "title": "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy (Google DeepMind)",
+      "url": "https://www.techmeme.com/261227/p9#a261227p9",
+      "source": "rss",
+      "score": 7.0,
+      "summary": "Google DeepMind adds safeguards and policy prohibitions to prevent its Gemini models from being used to break cryptography.",
+      "reason": "The announcement of Google DeepMind's policy and safeguards against using Gemini models for cryptographic attacks is a significant safety and policy development for AI and security practitioners, warranting prompt attention but not a paradigm‑shifting breakthrough.",
+      "tags": [
+        "AI safety",
+        "cryptography",
+        "policy",
+        "Google Gemini"
+      ],
+      "published_at": "2026-12-27T16:15:01+00:00"
     }
   ]
 }

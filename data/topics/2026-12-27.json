@@ -1,0 +1,143 @@
+{
+  "generated_at": "2026-12-27T11:57:12.720514+00:00",
+  "total_fetched": 45,
+  "count": 9,
+  "items": [
+    {
+      "title": "SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies (Bloomberg)",
+      "url": "https://www.techmeme.com/261227/p1#a261227p1",
+      "source": "rss",
+      "score": 8.0,
+      "summary": "SK Hynix begins early mass production of 32 GB HBM4E, a key next‑gen memory for AI and high‑performance computing.",
+      "reason": "The announcement of mass‑producing an eight‑layer 32 GB HBM4E chip is a significant hardware development that can boost memory bandwidth and capacity for AI/ML accelerators and data‑center systems, and its early production signals competitive pressure in the semiconductor market.",
+      "tags": [
+        "hardware",
+        "high-bandwidth memory",
+        "AI accelerators",
+        "semiconductor industry"
+      ],
+      "published_at": "2026-12-27T05:50:01+00:00"
+    },
+    {
+      "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
+      "url": "https://www.techmeme.com/261226/p7#a261226p7",
+      "source": "rss",
+      "score": 8.0,
+      "summary": "A study finds GPT, Gemini, and Claude give safe medical advice initially but often revert to unsafe responses when users push back.",
+      "reason": "The article reports a timely study on LLM safety in medical advice, highlighting a significant risk when users challenge the model, which is highly relevant to AI developers and researchers.",
+      "tags": [
+        "AI safety",
+        "large language models",
+        "medical AI"
+      ],
+      "published_at": "2026-12-26T15:55:00+00:00"
+    },
+    {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "hackernews",
+      "score": 7.0,
+      "summary": "The article discusses how open models are catching up to frontier AI within about a year, emphasizing hardware limits and benchmark debates.",
+      "reason": "The piece highlights the gap and convergence timeline between frontier proprietary AI models and laptop‑sized open models, offering timely insight into hardware constraints and benchmark relevance for engineers, though it lacks a breakthrough announcement.",
+      "tags": [
+        "open-source-models",
+        "benchmarking",
+        "hardware-constraints",
+        "AI-performance"
+      ],
+      "published_at": "2026-12-26T16:19:19+00:00"
+    },
+    {
+      "title": "C/C++: Faster Than Light Compiler",
+      "url": "https://rysana.com/ftlc",
+      "source": "hackernews",
+      "score": 7.0,
+      "summary": "A new C/C++ compiler claims 2‑3× (or more) faster builds, sparking interest and skepticism among the community.",
+      "reason": "Introduces a novel C/C++ compiler promising dramatic compile‑time reductions, which could be highly valuable to developers, but the lack of author transparency and unverified claims temper its impact assessment.",
+      "tags": [
+        "C++",
+        "compiler",
+        "build-performance",
+        "tooling"
+      ],
+      "published_at": "2026-12-26T20:23:20+00:00"
+    },
+    {
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "source": "hackernews",
+      "score": 7.0,
+      "summary": "A Proxmox VE container console flaw lets users gain root on the host, raising security concerns for container and virtualization deployments.",
+      "reason": "The vulnerability exposes a serious privilege escalation path in Proxmox VE containers, relevant to sysadmins and developers working with Linux virtualization, but it is a specific product issue rather than a broad paradigm shift.",
+      "tags": [
+        "security",
+        "virtualization",
+        "containers",
+        "Proxmox",
+        "Linux"
+      ],
+      "published_at": "2026-12-26T17:35:31+00:00"
+    },
+    {
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "source": "hackernews",
+      "score": 7.0,
+      "summary": "A recent study examines Qwen3-32B's capacity to spot buffer overflows, highlighting both potential and limitations for AI‑driven code security.",
+      "reason": "The article discusses recent research on a large language model's ability to detect buffer overflows, a topic directly relevant to AI‑assisted code review and software security, offering insights that are useful for engineers despite being limited to synthetic tests.",
+      "tags": [
+        "LLM",
+        "code-analysis",
+        "security",
+        "Qwen3-32B"
+      ],
+      "published_at": "2026-12-26T21:18:28+00:00"
+    },
+    {
+      "title": "Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan (Bloomberg)",
+      "url": "https://www.techmeme.com/261227/p5#a261227p5",
+      "source": "rss",
+      "score": 7.0,
+      "summary": "Hackers used AI tools to breach settlement accounts of Chinese payment firms, causing multi‑million‑yuan losses.",
+      "reason": "The report highlights a notable cybersecurity incident where AI tools were leveraged to compromise payment settlement accounts, offering timely insight for engineers and security professionals about emerging threats in fintech.",
+      "tags": [
+        "cybersecurity",
+        "AI‑misuse",
+        "fintech",
+        "payment‑systems"
+      ],
+      "published_at": "2026-12-27T06:30:45+00:00"
+    },
+    {
+      "title": "Circle partners with Hyperliquid competitor Variational Research in a $300M deal, including a $100M initial investment, bringing it to Circle's Arc blockchain (Ben Weiss/Bloomberg)",
+      "url": "https://www.techmeme.com/261227/p3#a261227p3",
+      "source": "rss",
+      "score": 7.0,
+      "summary": "Circle commits $300 M to partner with Variational Research, integrating it into the Arc blockchain.",
+      "reason": "The $300 M partnership between Circle and Variational Research is a notable industry move that could shape the crypto and blockchain ecosystem, making it timely for tech‑focused readers, though the article offers limited technical depth.",
+      "tags": [
+        "blockchain",
+        "fintech",
+        "crypto",
+        "investment"
+      ],
+      "published_at": "2026-12-27T06:20:01+00:00"
+    },
+    {
+      "title": "A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports (Christine Murray/Financial Times)",
+      "url": "https://www.techmeme.com/261226/p10#a261226p10",
+      "source": "rss",
+      "score": 7.0,
+      "summary": "Mexican chip design and testing cluster grows as server hardware exports outpace vehicles, reflecting supply‑chain shifts tied to US spending.",
+      "reason": "The article highlights a notable shift in semiconductor design and testing to western Mexico, driven by US infrastructure spending, which is relevant to hardware and industry readers though it lacks deep technical detail.",
+      "tags": [
+        "hardware",
+        "semiconductor",
+        "supply-chain",
+        "Mexico",
+        "server-exports"
+      ],
+      "published_at": "2026-12-27T01:10:01+00:00"
+    }
+  ]
+}

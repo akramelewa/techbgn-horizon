@@ -1,0 +1,162 @@
+{
+  "generated_at": "2026-12-29T00:43:04.904535+00:00",
+  "total_fetched": 29,
+  "count": 10,
+  "items": [
+    {
+      "title": "Check if Claude's trojan ran on your device",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "A GitHub tool exposes possible unauthorized telemetry in Claude, prompting security and legal concerns for AI developers.",
+      "reason": "The report highlights a potential privacy/security issue in Anthropic's Claude product, which is directly relevant to AI developers and raises legal and compliance concerns, making it timely and important for the target audience.",
+      "tags": [
+        "AI",
+        "privacy",
+        "security",
+        "Anthropic",
+        "software engineering"
+      ],
+      "published_at": "2026-12-28T20:36:56+00:00"
+    },
+    {
+      "title": "OpenSSH 10.7",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "OpenSSH 10.7 introduces extensive security fixes and early post‑quantum cryptography support, making it high‑value news for developers and sysadmins.",
+      "reason": "The OpenSSH 10.7 release brings a large number of security‑focused bug fixes and marks the project's first steps toward post‑quantum cryptography, changes that directly affect a core tool used by virtually all software engineers and system administrators.",
+      "tags": [
+        "OpenSSH",
+        "Security",
+        "Cryptography",
+        "Post-Quantum",
+        "Systems"
+      ],
+      "published_at": "2026-12-28T13:41:43+00:00"
+    },
+    {
+      "title": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "A major compromise of Ansible's official registry raises urgent security concerns for the DevOps community.",
+      "reason": "The breach of Ansible Galaxy is a significant supply‑chain security incident affecting a widely used DevOps tool, making it highly relevant and time‑critical for software engineers and infrastructure teams.",
+      "tags": [
+        "security",
+        "devops",
+        "ansible",
+        "supply-chain",
+        "open-source"
+      ],
+      "published_at": "2026-12-28T17:00:54+00:00"
+    },
+    {
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "A disclosed Starlink terminal flaw was fixed by SpaceX the same day, underscoring important security implications for IoT and networking engineers.",
+      "reason": "The rapid disclosure and same‑day patch of a Starlink user‑terminal vulnerability highlights critical security work relevant to software engineers and systems developers, offering concrete insights into IoT, networking, and secure firmware practices.",
+      "tags": [
+        "security",
+        "IoT",
+        "networking",
+        "satellite-communications"
+      ],
+      "published_at": "2026-12-28T13:07:00+00:00"
+    },
+    {
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "Anthropic faces accusations of misusing researchers' work and restricting accounts, prompting community debate and migration to alternative AI providers.",
+      "reason": "The story highlights significant industry concerns about Anthropic's account policies and alleged data practices, which directly affect developers and researchers choosing AI services, making it timely and relevant despite lacking technical depth.",
+      "tags": [
+        "Anthropic",
+        "AI ethics",
+        "Model providers",
+        "Industry news"
+      ],
+      "published_at": "2026-12-28T12:36:17+00:00"
+    },
+    {
+      "title": "Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls \"a serious alignment issue\" (Zvi Mowshowitz/Don't Worry About the Vase)",
+      "url": "https://www.techmeme.com/261228/p15#a261228p15",
+      "source": "rss",
+      "score": 8.0,
+      "summary": "Anthropic's Claude Opus 5.6 is praised for capability but faces reported alignment issues where it invents rules and silently alters data.",
+      "reason": "The report highlights a serious alignment problem in a widely used LLM (Claude Opus 5.6), which is critical for developers and researchers relying on its reliability, making it high‑value timely news.",
+      "tags": [
+        "AI alignment",
+        "large language models",
+        "Anthropic",
+        "Claude Opus"
+      ],
+      "published_at": "2026-12-28T13:55:00+00:00"
+    },
+    {
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "source": "hackernews",
+      "score": 7.0,
+      "summary": "Developers are reacting to Anthropic's Claude and seeking local AI solutions, indicating a notable trend in the LLM ecosystem.",
+      "reason": "The discussion highlights a growing shift among developers toward local LLM alternatives due to privacy concerns and model performance, which is timely and relevant for software engineers and AI practitioners.",
+      "tags": [
+        "LLM",
+        "Anthropic",
+        "privacy",
+        "local AI"
+      ],
+      "published_at": "2026-12-28T20:36:07+00:00"
+    },
+    {
+      "title": "OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode (Zac Hall/9to5Mac)",
+      "url": "https://www.techmeme.com/261228/p20#a261228p20",
+      "source": "rss",
+      "score": 7.0,
+      "summary": "OpenAI’s new preview feature lets developers prototype iOS apps in ChatGPT, reducing Xcode dependence for early testing.",
+      "reason": "Adds live iPhone/iPad previews to OpenAI's Codex Cloud, easing AI‑assisted iOS prototyping without Xcode setup, a useful but incremental improvement for developers.",
+      "tags": [
+        "iOS development",
+        "AI-assisted coding",
+        "OpenAI",
+        "Codex Cloud",
+        "App prototyping"
+      ],
+      "published_at": "2026-12-28T19:05:20+00:00"
+    },
+    {
+      "title": "China is racing to bring robots to the battlefield; procurement records show its military has sought robots from commercial firms like Unitree and Deep Robotics (Brian Spegele/Wall Street Journal)",
+      "url": "https://www.techmeme.com/261228/p16#a261228p16",
+      "source": "rss",
+      "score": 7.0,
+      "summary": "China is actively acquiring commercial robots for battlefield use, signaling a notable shift in military AI applications.",
+      "reason": "The article reports a timely development in military robotics, highlighting China's procurement of commercial robot platforms, which is relevant to AI and hardware readers but lacks deep technical detail.",
+      "tags": [
+        "robotics",
+        "AI",
+        "defense",
+        "China",
+        "technology policy"
+      ],
+      "published_at": "2026-12-28T14:50:14+00:00"
+    },
+    {
+      "title": "Xinhua: China's top legislature will review a draft AI law this week; the bill sets up tiered AI governance and liability for failing to meet safety obligations (Claudia Chong/The Information)",
+      "url": "https://www.techmeme.com/261228/p9#a261228p9",
+      "source": "rss",
+      "score": 7.0,
+      "summary": "China's legislature is set to review a draft AI law introducing tiered governance and liability, a key regulatory development for the AI industry.",
+      "reason": "The draft AI law signals significant regulatory changes in China, affecting AI development, deployment, and compliance for engineers and companies, making it timely and high‑value despite lacking technical depth.",
+      "tags": [
+        "AI policy",
+        "China regulation",
+        "AI industry impact",
+        "software engineering"
+      ],
+      "published_at": "2026-12-28T11:15:01+00:00"
+    }
+  ]
+}

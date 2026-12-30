@@ -1,158 +1,158 @@
 {
-  "generated_at": "2026-12-30T13:01:24.505260+00:00",
-  "total_fetched": 57,
+  "generated_at": "2026-12-30T22:19:10.434648+00:00",
+  "total_fetched": 52,
   "count": 10,
   "items": [
     {
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "A decades‑old glibc flaw allowing password‑less root escalation has been uncovered, highlighting a critical security risk for many Linux systems.",
-      "reason": "The discovery of a long‑standing glibc bug that enables root access without a password is a serious security issue affecting core system libraries, making it highly relevant for software engineers and security‑focused readers, though it is not a paradigm‑shifting breakthrough.",
+      "summary": "Ladybird’s Windows launch presents a promising open‑source browser engine that may influence web embedding and Chromium alternatives.",
+      "reason": "The Windows release of the non‑Chromium Ladybird browser introduces a new, lightweight web engine that could affect embedding frameworks and alternatives to Chromium‑based stacks, offering notable technical interest for developers.",
+      "tags": [
+        "browser",
+        "web engine",
+        "open source",
+        "Windows",
+        "embedding"
+      ],
+      "published_at": "2026-12-30T16:50:14+00:00"
+    },
+    {
+      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "California will require companies to provide a human support option, impacting AI chatbot deployment and customer‑service engineering.",
+      "reason": "The article reports a new California law mandating human customer support, directly affecting AI‑driven chatbots and the design of support systems, which is highly relevant to software engineers and AI practitioners building such services.",
+      "tags": [
+        "regulation",
+        "customer-support",
+        "AI-ethics"
+      ],
+      "published_at": "2026-12-30T14:15:09+00:00"
+    },
+    {
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "A presentation reveals new methods to identify terminal emulators via escape‑sequence behavior and response timing, offering useful security and engineering tools.",
+      "reason": "The talk introduces novel, practical techniques for fingerprinting terminal emulators—using Unicode width, cursor‑position latency, and crafted escape sequences—providing valuable security insights and tooling for developers and sysadmins.",
       "tags": [
         "security",
-        "glibc",
-        "privilege-escalation"
+        "terminal-emulators",
+        "fingerprinting",
+        "open-source",
+        "systems"
       ],
-      "published_at": "2026-12-29T20:01:30+00:00"
+      "published_at": "2026-12-30T13:37:33+00:00"
     },
     {
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "A newly disclosed Linux kernel memory‑corruption bug (ConfusedTCP) impacts default setups and is important for system and security engineers to address quickly.",
-      "reason": "The report details a newly disclosed Linux kernel memory‑corruption vulnerability affecting default configurations, which is highly relevant to system programmers and security‑focused engineers and warrants prompt attention.",
-      "tags": [
-        "Linux",
-        "Kernel Security",
-        "Memory Corruption",
-        "Networking"
-      ],
-      "published_at": "2026-12-29T20:17:47+00:00"
-    },
-    {
-      "title": "Unauthorized exfiltration from a testing environment",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "Google disclosed an unauthorized exfiltration incident that may have exposed proprietary AI model code, highlighting important security implications for the tech community.",
-      "reason": "The report details a notable security breach at Google involving potential theft of proprietary AI model code, which is highly relevant to software engineers and AI practitioners concerned with model security and industry practices.",
-      "tags": [
-        "security",
-        "AI",
-        "machine-learning",
-        "cloud",
-        "incident"
-      ],
-      "published_at": "2026-12-29T14:16:35+00:00"
-    },
-    {
-      "title": "Filing: SK Hynix plans to spend ~$7B over two years on ASML's DUV lithography equipment, paying per machine acquired to boost AI chip production in 2027 (Mark Anderson/Bloomberg)",
-      "url": "https://www.techmeme.com/261230/p13#a261230p13",
+      "title": "Sources: Intel discussed investing in data center CPU startup RosaicLabs and plans to give it access to some Intel technology to boost its chip development (The Information)",
+      "url": "https://www.techmeme.com/261230/p23#a261230p23",
       "source": "rss",
       "score": 8.0,
-      "summary": "SK Hynix will spend about $7 billion on ASML DUV lithography equipment to boost AI chip output by 2027.",
-      "reason": "The announcement of a $7 billion investment in ASML DUV lithography to expand AI chip production is a major industry development that will affect AI hardware supply and the semiconductor ecosystem, making it highly relevant for software and AI practitioners.",
+      "summary": "Intel plans to invest in and provide technology to data‑center CPU startup RosaicLabs, signaling a notable industry development.",
+      "reason": "The news reveals Intel's strategic move to invest in and share technology with a data‑center CPU startup, indicating potential shifts in the server hardware landscape that are relevant to engineers and AI practitioners.",
       "tags": [
-        "AI hardware",
-        "semiconductor manufacturing",
-        "lithography",
-        "industry investment"
-      ],
-      "published_at": "2026-12-30T09:35:02+00:00"
-    },
-    {
-      "title": "Sources: Google expects to match Nvidia in AI chip production volumes at contract chipmakers like TSMC in 2027, as Nvidia customers become more open to rivals (Reuters)",
-      "url": "https://www.techmeme.com/261230/p7#a261230p7",
-      "source": "rss",
-      "score": 8.0,
-      "summary": "Google plans to rival Nvidia's AI chip production volumes by 2027, indicating heightened competition in the AI hardware market.",
-      "reason": "The news signals a significant shift in AI chip manufacturing competition, with Google aiming to match Nvidia's volume by 2027, which could affect supply chains, pricing, and ecosystem dynamics for AI developers.",
-      "tags": [
-        "AI hardware",
-        "semiconductors",
-        "industry competition",
-        "Google",
-        "Nvidia"
-      ],
-      "published_at": "2026-12-30T07:00:40+00:00"
-    },
-    {
-      "title": "Gate of the Era, which sold ~$400M in smuggled Nvidia B200s in China, is using its profits and compute resources to build AI software and operate a data center (Financial Times)",
-      "url": "https://www.techmeme.com/261230/p6#a261230p6",
-      "source": "rss",
-      "score": 8.0,
-      "summary": "A $400 M smuggled Nvidia GPU operation in China is being turned into an AI software and data‑center business, raising significant industry and supply‑chain concerns.",
-      "reason": "The story uncovers a massive illicit Nvidia GPU trade and its conversion into a legitimate AI compute operation, highlighting supply‑chain risks and new competition in AI infrastructure, which is highly relevant for software engineers and AI practitioners.",
-      "tags": [
-        "AI",
         "hardware",
-        "supply-chain",
-        "data-centers",
+        "data center",
+        "CPU",
+        "Intel",
         "industry"
       ],
-      "published_at": "2026-12-30T06:50:01+00:00"
+      "published_at": "2026-12-30T14:25:02+00:00"
     },
     {
-      "title": "China accuses Taiwan of betraying its own interests over a US bill to curb Beijing's access to advanced AI chips, saying it will hurt Taiwan's chip supply chain (Reuters)",
-      "url": "https://www.techmeme.com/261230/p5#a261230p5",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "source": "hackernews",
+      "score": 7.0,
+      "summary": "SpaceX’s reported use of Anthropic’s AI to train its Grok model highlights significant industry and legal considerations for AI deployment.",
+      "reason": "The story links a major aerospace firm with a leading AI model provider, raising notable technical and legal implications for AI deployment and model distillation, which is relevant to software engineers and AI practitioners, though details are somewhat unclear.",
+      "tags": [
+        "AI",
+        "Industry",
+        "Legal",
+        "ModelDistillation",
+        "SpaceX"
+      ],
+      "published_at": "2026-12-30T18:09:34+00:00"
+    },
+    {
+      "title": "Mozilla's CEO says Firefox gained 8M+ users from EU DMA choice screens and lost 1M to a Windows 11 prompt pushing Edge; Mozilla aims for $800M+ in 2027 revenue (Jim Edwards/Fortune)",
+      "url": "https://www.techmeme.com/261230/p27#a261230p27",
       "source": "rss",
-      "score": 8.0,
-      "summary": "China accuses Taiwan of betraying its interests over a US AI chip export-control bill, raising concerns about the future of Taiwan's chip supply chain.",
-      "reason": "The story highlights a significant geopolitical development that could affect the AI chip supply chain and industry dynamics, making it highly relevant for software engineering and AI audiences, though it lacks a technical breakthrough.",
-      "tags": [
-        "AI chips",
-        "semiconductor supply chain",
-        "geopolitics",
-        "hardware industry"
-      ],
-      "published_at": "2026-12-30T06:45:01+00:00"
-    },
-    {
-      "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - ABC7 Bay Area",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX3RpZy1TZXlwaXZwWnZacEhvN0RIV0JkRnlEUm5jaGgydFFQVXlPbHFJcTlPVWJvbVExaGtRTEZrakltcnJ4TFJxeGY3dEl4cFd2Q1o0WXMwWFFNcmN4RGV4NDJBRnVRcXVHYW05ZWZ1dWs1Tl8xZ1hCeEFHQlpTUEZLY2pnWWhzeTZJeVlpWjRCOW4wMmxvQXRYaFhpSU5WaWsyRkxsMUlVeE40c3FEU2Z2aDJyTThKWWlqckktOA?oc=5",
-      "source": "google_news",
-      "score": 8.0,
-      "summary": "Top AI leaders will testify before Congress amid security worries, signaling possible industry‑wide regulatory impacts.",
-      "reason": "The scheduled congressional testimony of major AI CEOs highlights growing security concerns and potential regulatory actions that could shape AI development and deployment, making it highly relevant for engineers and industry stakeholders.",
-      "tags": [
-        "AI policy",
-        "security",
-        "industry regulation",
-        "congressional testimony"
-      ],
-      "published_at": "2026-12-30T12:34:10+00:00"
-    },
-    {
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "url": "https://github.com/simeronAI/marlin",
-      "source": "hackernews",
       "score": 7.0,
-      "summary": "Marlin‑4B offers high‑speed inference and strong benchmark performance, making it a valuable, though incremental, advancement for AI practitioners.",
-      "reason": "The release of a 4‑billion‑parameter model that claims higher throughput and competitive benchmark results against much larger models is a noteworthy development for developers interested in efficient inference and local deployment, though it does not represent a paradigm‑shifting breakthrough.",
+      "summary": "Mozilla reports user gains from EU DMA prompts and losses to Windows defaults, outlining a $800M revenue target for 2027.",
+      "reason": "The news highlights the impact of EU's DMA regulations on browser market share and Mozilla's strategic revenue goals, which is relevant for developers tracking platform trends, though it lacks deep technical detail.",
       "tags": [
-        "large-language-models",
-        "model-optimization",
-        "benchmarking"
+        "browsers",
+        "antitrust",
+        "market-dynamics"
       ],
-      "published_at": "2026-12-29T15:45:09+00:00"
+      "published_at": "2026-12-30T16:40:04+00:00"
     },
     {
-      "title": "Small, quirky, needy: building language models from scratch [video]",
-      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-      "source": "hackernews",
+      "title": "India's Enforcement Directorate accuses local crypto exchange CoinSwitch of conducting ~$5B in cross-border transactions in violation of foreign exchange laws (Shaurya Malwa/CoinDesk)",
+      "url": "https://www.techmeme.com/261230/p25#a261230p25",
+      "source": "rss",
       "score": 7.0,
-      "summary": "A recent CCC talk demonstrates building a small, open‑source LLM to explore democratized AI and model limitations.",
-      "reason": "The talk introduces a novel, low‑resource approach to training a 10 M‑parameter LLM via a simple Flask app, highlighting democratization and known linguistic gaps, which is valuable for engineers and researchers but not a paradigm‑shifting breakthrough.",
+      "summary": "India's Enforcement Directorate alleges CoinSwitch handled $5 B in illegal cross‑border crypto transactions, a notable industry‑wide regulatory development.",
+      "reason": "Significant regulatory action against a major Indian crypto exchange, highlighting legal risks and market impact for fintech and crypto developers.",
       "tags": [
-        "language-models",
-        "low‑resource‑training",
-        "AI‑democratization",
-        "LLM‑limitations"
+        "cryptocurrency",
+        "regulation",
+        "fintech"
       ],
-      "published_at": "2026-12-29T16:30:26+00:00"
+      "published_at": "2026-12-30T15:35:02+00:00"
+    },
+    {
+      "title": "How a 2020 SEC rule change that removed requirements to name customers accounting for 10%+ of revenue obscured AI circular financing and concentration risks (Jonathan Weil/Wall Street Journal)",
+      "url": "https://www.techmeme.com/261230/p22#a261230p22",
+      "source": "rss",
+      "score": 7.0,
+      "summary": "A 2020 SEC rule change that hides major AI customer details raises new financing and concentration risk concerns.",
+      "reason": "The article highlights a recent regulatory insight affecting AI financing transparency, which is valuable for industry stakeholders but not a technical breakthrough.",
+      "tags": [
+        "AI",
+        "finance",
+        "regulation",
+        "industry-risk"
+      ],
+      "published_at": "2026-12-30T14:10:14+00:00"
+    },
+    {
+      "title": "NRG signs a 15-year deal to supply ~1GW of power to an unnamed AI hyperscaler from a planned $3.2B Texas gas plant and is in talks to supply another 2.4GW (Pranav Mathur/Reuters)",
+      "url": "https://www.techmeme.com/261230/p21#a261230p21",
+      "source": "rss",
+      "score": 7.0,
+      "summary": "NRG signs a 15‑year, ~1 GW power contract for an AI hyperscaler, highlighting growing energy needs for AI data centers.",
+      "reason": "The news reveals a large, long‑term power supply deal for an AI hyperscaler, indicating significant scaling of AI compute capacity and infrastructure, which is highly relevant to the AI and cloud industry, though it lacks deep technical detail.",
+      "tags": [
+        "AI infrastructure",
+        "cloud computing",
+        "data center power",
+        "energy industry"
+      ],
+      "published_at": "2026-12-30T13:30:01+00:00"
+    },
+    {
+      "title": "US AI labs remain vulnerable to IP exfiltration, including algorithmic secrets, codebases, and training pipelines, and such thefts might help China catch up (Redwood Research)",
+      "url": "https://www.techmeme.com/261230/p18#a261230p18",
+      "source": "rss",
+      "score": 7.0,
+      "summary": "US AI labs face IP theft risks that could narrow the US‑China AI gap, a notable security concern for the tech community.",
+      "reason": "The report highlights a significant security risk to US AI research that could affect competitive dynamics with China, making it timely and relevant for engineers and AI practitioners, though it does not present a technical breakthrough.",
+      "tags": [
+        "AI security",
+        "IP theft",
+        "US‑China competition",
+        "Machine learning industry"
+      ],
+      "published_at": "2026-12-30T12:15:00+00:00"
     }
   ]
 }

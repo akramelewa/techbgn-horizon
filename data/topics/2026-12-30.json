@@ -1,0 +1,158 @@
+{
+  "generated_at": "2026-12-30T13:01:24.505260+00:00",
+  "total_fetched": 57,
+  "count": 10,
+  "items": [
+    {
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "A decades‑old glibc flaw allowing password‑less root escalation has been uncovered, highlighting a critical security risk for many Linux systems.",
+      "reason": "The discovery of a long‑standing glibc bug that enables root access without a password is a serious security issue affecting core system libraries, making it highly relevant for software engineers and security‑focused readers, though it is not a paradigm‑shifting breakthrough.",
+      "tags": [
+        "security",
+        "glibc",
+        "privilege-escalation"
+      ],
+      "published_at": "2026-12-29T20:01:30+00:00"
+    },
+    {
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "A newly disclosed Linux kernel memory‑corruption bug (ConfusedTCP) impacts default setups and is important for system and security engineers to address quickly.",
+      "reason": "The report details a newly disclosed Linux kernel memory‑corruption vulnerability affecting default configurations, which is highly relevant to system programmers and security‑focused engineers and warrants prompt attention.",
+      "tags": [
+        "Linux",
+        "Kernel Security",
+        "Memory Corruption",
+        "Networking"
+      ],
+      "published_at": "2026-12-29T20:17:47+00:00"
+    },
+    {
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "Google disclosed an unauthorized exfiltration incident that may have exposed proprietary AI model code, highlighting important security implications for the tech community.",
+      "reason": "The report details a notable security breach at Google involving potential theft of proprietary AI model code, which is highly relevant to software engineers and AI practitioners concerned with model security and industry practices.",
+      "tags": [
+        "security",
+        "AI",
+        "machine-learning",
+        "cloud",
+        "incident"
+      ],
+      "published_at": "2026-12-29T14:16:35+00:00"
+    },
+    {
+      "title": "Filing: SK Hynix plans to spend ~$7B over two years on ASML's DUV lithography equipment, paying per machine acquired to boost AI chip production in 2027 (Mark Anderson/Bloomberg)",
+      "url": "https://www.techmeme.com/261230/p13#a261230p13",
+      "source": "rss",
+      "score": 8.0,
+      "summary": "SK Hynix will spend about $7 billion on ASML DUV lithography equipment to boost AI chip output by 2027.",
+      "reason": "The announcement of a $7 billion investment in ASML DUV lithography to expand AI chip production is a major industry development that will affect AI hardware supply and the semiconductor ecosystem, making it highly relevant for software and AI practitioners.",
+      "tags": [
+        "AI hardware",
+        "semiconductor manufacturing",
+        "lithography",
+        "industry investment"
+      ],
+      "published_at": "2026-12-30T09:35:02+00:00"
+    },
+    {
+      "title": "Sources: Google expects to match Nvidia in AI chip production volumes at contract chipmakers like TSMC in 2027, as Nvidia customers become more open to rivals (Reuters)",
+      "url": "https://www.techmeme.com/261230/p7#a261230p7",
+      "source": "rss",
+      "score": 8.0,
+      "summary": "Google plans to rival Nvidia's AI chip production volumes by 2027, indicating heightened competition in the AI hardware market.",
+      "reason": "The news signals a significant shift in AI chip manufacturing competition, with Google aiming to match Nvidia's volume by 2027, which could affect supply chains, pricing, and ecosystem dynamics for AI developers.",
+      "tags": [
+        "AI hardware",
+        "semiconductors",
+        "industry competition",
+        "Google",
+        "Nvidia"
+      ],
+      "published_at": "2026-12-30T07:00:40+00:00"
+    },
+    {
+      "title": "Gate of the Era, which sold ~$400M in smuggled Nvidia B200s in China, is using its profits and compute resources to build AI software and operate a data center (Financial Times)",
+      "url": "https://www.techmeme.com/261230/p6#a261230p6",
+      "source": "rss",
+      "score": 8.0,
+      "summary": "A $400 M smuggled Nvidia GPU operation in China is being turned into an AI software and data‑center business, raising significant industry and supply‑chain concerns.",
+      "reason": "The story uncovers a massive illicit Nvidia GPU trade and its conversion into a legitimate AI compute operation, highlighting supply‑chain risks and new competition in AI infrastructure, which is highly relevant for software engineers and AI practitioners.",
+      "tags": [
+        "AI",
+        "hardware",
+        "supply-chain",
+        "data-centers",
+        "industry"
+      ],
+      "published_at": "2026-12-30T06:50:01+00:00"
+    },
+    {
+      "title": "China accuses Taiwan of betraying its own interests over a US bill to curb Beijing's access to advanced AI chips, saying it will hurt Taiwan's chip supply chain (Reuters)",
+      "url": "https://www.techmeme.com/261230/p5#a261230p5",
+      "source": "rss",
+      "score": 8.0,
+      "summary": "China accuses Taiwan of betraying its interests over a US AI chip export-control bill, raising concerns about the future of Taiwan's chip supply chain.",
+      "reason": "The story highlights a significant geopolitical development that could affect the AI chip supply chain and industry dynamics, making it highly relevant for software engineering and AI audiences, though it lacks a technical breakthrough.",
+      "tags": [
+        "AI chips",
+        "semiconductor supply chain",
+        "geopolitics",
+        "hardware industry"
+      ],
+      "published_at": "2026-12-30T06:45:01+00:00"
+    },
+    {
+      "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - ABC7 Bay Area",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX3RpZy1TZXlwaXZwWnZacEhvN0RIV0JkRnlEUm5jaGgydFFQVXlPbHFJcTlPVWJvbVExaGtRTEZrakltcnJ4TFJxeGY3dEl4cFd2Q1o0WXMwWFFNcmN4RGV4NDJBRnVRcXVHYW05ZWZ1dWs1Tl8xZ1hCeEFHQlpTUEZLY2pnWWhzeTZJeVlpWjRCOW4wMmxvQXRYaFhpSU5WaWsyRkxsMUlVeE40c3FEU2Z2aDJyTThKWWlqckktOA?oc=5",
+      "source": "google_news",
+      "score": 8.0,
+      "summary": "Top AI leaders will testify before Congress amid security worries, signaling possible industry‑wide regulatory impacts.",
+      "reason": "The scheduled congressional testimony of major AI CEOs highlights growing security concerns and potential regulatory actions that could shape AI development and deployment, making it highly relevant for engineers and industry stakeholders.",
+      "tags": [
+        "AI policy",
+        "security",
+        "industry regulation",
+        "congressional testimony"
+      ],
+      "published_at": "2026-12-30T12:34:10+00:00"
+    },
+    {
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "source": "hackernews",
+      "score": 7.0,
+      "summary": "Marlin‑4B offers high‑speed inference and strong benchmark performance, making it a valuable, though incremental, advancement for AI practitioners.",
+      "reason": "The release of a 4‑billion‑parameter model that claims higher throughput and competitive benchmark results against much larger models is a noteworthy development for developers interested in efficient inference and local deployment, though it does not represent a paradigm‑shifting breakthrough.",
+      "tags": [
+        "large-language-models",
+        "model-optimization",
+        "benchmarking"
+      ],
+      "published_at": "2026-12-29T15:45:09+00:00"
+    },
+    {
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "source": "hackernews",
+      "score": 7.0,
+      "summary": "A recent CCC talk demonstrates building a small, open‑source LLM to explore democratized AI and model limitations.",
+      "reason": "The talk introduces a novel, low‑resource approach to training a 10 M‑parameter LLM via a simple Flask app, highlighting democratization and known linguistic gaps, which is valuable for engineers and researchers but not a paradigm‑shifting breakthrough.",
+      "tags": [
+        "language-models",
+        "low‑resource‑training",
+        "AI‑democratization",
+        "LLM‑limitations"
+      ],
+      "published_at": "2026-12-29T16:30:26+00:00"
+    }
+  ]
+}

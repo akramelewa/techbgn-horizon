@@ -1,156 +1,158 @@
 {
-  "generated_at": "2026-12-29T22:21:19.480377+00:00",
-  "total_fetched": 48,
+  "generated_at": "2026-12-30T13:01:24.505260+00:00",
+  "total_fetched": 57,
   "count": 10,
   "items": [
-    {
-      "title": "Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a \"security incident\" (Reuters)",
-      "url": "https://www.techmeme.com/261229/p15#a261229p15",
-      "source": "rss",
-      "score": 9.0,
-      "summary": "A hacker stole code from Google's Gemini 4 AI models, marking the first known public code theft from a major AI company.",
-      "reason": "The reported theft of source code from Google's Gemini 4 models is a rare, high‑impact security breach affecting a leading AI platform, making it highly relevant and urgent for software engineers and AI practitioners.",
-      "tags": [
-        "AI security",
-        "Google Gemini",
-        "code theft",
-        "cybersecurity"
-      ],
-      "published_at": "2026-12-29T18:55:01+00:00"
-    },
     {
       "title": "A 26-year-old glibc bug that gives you root without a password",
       "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "A long‑standing glibc flaw allowing password‑less root escalation has been uncovered, posing a significant security risk for Linux users.",
-      "reason": "The discovery of an old glibc bug that enables root access without a password is a serious security issue affecting a core component of Linux systems, making it highly relevant for software engineers and system developers, though it is not a paradigm‑shifting breakthrough.",
+      "summary": "A decades‑old glibc flaw allowing password‑less root escalation has been uncovered, highlighting a critical security risk for many Linux systems.",
+      "reason": "The discovery of a long‑standing glibc bug that enables root access without a password is a serious security issue affecting core system libraries, making it highly relevant for software engineers and security‑focused readers, though it is not a paradigm‑shifting breakthrough.",
       "tags": [
         "security",
         "glibc",
-        "Linux",
-        "privilege escalation"
+        "privilege-escalation"
       ],
       "published_at": "2026-12-29T20:01:30+00:00"
+    },
+    {
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "A newly disclosed Linux kernel memory‑corruption bug (ConfusedTCP) impacts default setups and is important for system and security engineers to address quickly.",
+      "reason": "The report details a newly disclosed Linux kernel memory‑corruption vulnerability affecting default configurations, which is highly relevant to system programmers and security‑focused engineers and warrants prompt attention.",
+      "tags": [
+        "Linux",
+        "Kernel Security",
+        "Memory Corruption",
+        "Networking"
+      ],
+      "published_at": "2026-12-29T20:17:47+00:00"
+    },
+    {
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "Google disclosed an unauthorized exfiltration incident that may have exposed proprietary AI model code, highlighting important security implications for the tech community.",
+      "reason": "The report details a notable security breach at Google involving potential theft of proprietary AI model code, which is highly relevant to software engineers and AI practitioners concerned with model security and industry practices.",
+      "tags": [
+        "security",
+        "AI",
+        "machine-learning",
+        "cloud",
+        "incident"
+      ],
+      "published_at": "2026-12-29T14:16:35+00:00"
+    },
+    {
+      "title": "Filing: SK Hynix plans to spend ~$7B over two years on ASML's DUV lithography equipment, paying per machine acquired to boost AI chip production in 2027 (Mark Anderson/Bloomberg)",
+      "url": "https://www.techmeme.com/261230/p13#a261230p13",
+      "source": "rss",
+      "score": 8.0,
+      "summary": "SK Hynix will spend about $7 billion on ASML DUV lithography equipment to boost AI chip output by 2027.",
+      "reason": "The announcement of a $7 billion investment in ASML DUV lithography to expand AI chip production is a major industry development that will affect AI hardware supply and the semiconductor ecosystem, making it highly relevant for software and AI practitioners.",
+      "tags": [
+        "AI hardware",
+        "semiconductor manufacturing",
+        "lithography",
+        "industry investment"
+      ],
+      "published_at": "2026-12-30T09:35:02+00:00"
+    },
+    {
+      "title": "Sources: Google expects to match Nvidia in AI chip production volumes at contract chipmakers like TSMC in 2027, as Nvidia customers become more open to rivals (Reuters)",
+      "url": "https://www.techmeme.com/261230/p7#a261230p7",
+      "source": "rss",
+      "score": 8.0,
+      "summary": "Google plans to rival Nvidia's AI chip production volumes by 2027, indicating heightened competition in the AI hardware market.",
+      "reason": "The news signals a significant shift in AI chip manufacturing competition, with Google aiming to match Nvidia's volume by 2027, which could affect supply chains, pricing, and ecosystem dynamics for AI developers.",
+      "tags": [
+        "AI hardware",
+        "semiconductors",
+        "industry competition",
+        "Google",
+        "Nvidia"
+      ],
+      "published_at": "2026-12-30T07:00:40+00:00"
+    },
+    {
+      "title": "Gate of the Era, which sold ~$400M in smuggled Nvidia B200s in China, is using its profits and compute resources to build AI software and operate a data center (Financial Times)",
+      "url": "https://www.techmeme.com/261230/p6#a261230p6",
+      "source": "rss",
+      "score": 8.0,
+      "summary": "A $400 M smuggled Nvidia GPU operation in China is being turned into an AI software and data‑center business, raising significant industry and supply‑chain concerns.",
+      "reason": "The story uncovers a massive illicit Nvidia GPU trade and its conversion into a legitimate AI compute operation, highlighting supply‑chain risks and new competition in AI infrastructure, which is highly relevant for software engineers and AI practitioners.",
+      "tags": [
+        "AI",
+        "hardware",
+        "supply-chain",
+        "data-centers",
+        "industry"
+      ],
+      "published_at": "2026-12-30T06:50:01+00:00"
+    },
+    {
+      "title": "China accuses Taiwan of betraying its own interests over a US bill to curb Beijing's access to advanced AI chips, saying it will hurt Taiwan's chip supply chain (Reuters)",
+      "url": "https://www.techmeme.com/261230/p5#a261230p5",
+      "source": "rss",
+      "score": 8.0,
+      "summary": "China accuses Taiwan of betraying its interests over a US AI chip export-control bill, raising concerns about the future of Taiwan's chip supply chain.",
+      "reason": "The story highlights a significant geopolitical development that could affect the AI chip supply chain and industry dynamics, making it highly relevant for software engineering and AI audiences, though it lacks a technical breakthrough.",
+      "tags": [
+        "AI chips",
+        "semiconductor supply chain",
+        "geopolitics",
+        "hardware industry"
+      ],
+      "published_at": "2026-12-30T06:45:01+00:00"
+    },
+    {
+      "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - ABC7 Bay Area",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX3RpZy1TZXlwaXZwWnZacEhvN0RIV0JkRnlEUm5jaGgydFFQVXlPbHFJcTlPVWJvbVExaGtRTEZrakltcnJ4TFJxeGY3dEl4cFd2Q1o0WXMwWFFNcmN4RGV4NDJBRnVRcXVHYW05ZWZ1dWs1Tl8xZ1hCeEFHQlpTUEZLY2pnWWhzeTZJeVlpWjRCOW4wMmxvQXRYaFhpSU5WaWsyRkxsMUlVeE40c3FEU2Z2aDJyTThKWWlqckktOA?oc=5",
+      "source": "google_news",
+      "score": 8.0,
+      "summary": "Top AI leaders will testify before Congress amid security worries, signaling possible industry‑wide regulatory impacts.",
+      "reason": "The scheduled congressional testimony of major AI CEOs highlights growing security concerns and potential regulatory actions that could shape AI development and deployment, making it highly relevant for engineers and industry stakeholders.",
+      "tags": [
+        "AI policy",
+        "security",
+        "industry regulation",
+        "congressional testimony"
+      ],
+      "published_at": "2026-12-30T12:34:10+00:00"
     },
     {
       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
       "url": "https://github.com/simeronAI/marlin",
       "source": "hackernews",
-      "score": 8.0,
-      "summary": "Marlin‑4B demonstrates strong performance and speed, challenging larger LLMs and appealing to developers seeking efficient local inference.",
-      "reason": "The announcement of a 4B open‑source model that claims to outperform much larger models on several benchmarks and offers high inference throughput is a noteworthy development for engineers focused on efficient AI deployment, though it is an incremental improvement rather than a paradigm shift.",
+      "score": 7.0,
+      "summary": "Marlin‑4B offers high‑speed inference and strong benchmark performance, making it a valuable, though incremental, advancement for AI practitioners.",
+      "reason": "The release of a 4‑billion‑parameter model that claims higher throughput and competitive benchmark results against much larger models is a noteworthy development for developers interested in efficient inference and local deployment, though it does not represent a paradigm‑shifting breakthrough.",
       "tags": [
         "large-language-models",
-        "model-efficiency",
-        "benchmarking",
-        "open-source"
+        "model-optimization",
+        "benchmarking"
       ],
       "published_at": "2026-12-29T15:45:09+00:00"
-    },
-    {
-      "title": "The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 (Cecilia Kang/New York Times)",
-      "url": "https://www.techmeme.com/261229/p8#a261229p8",
-      "source": "rss",
-      "score": 8.0,
-      "summary": "Top AI leaders are slated to testify before Congress on AI safety, signaling significant regulatory attention.",
-      "reason": "The news reports a high‑profile congressional hearing with leading AI executives, highlighting urgent policy and safety concerns that could shape the industry and affect engineers and researchers.",
-      "tags": [
-        "AI safety",
-        "technology policy",
-        "industry leadership"
-      ],
-      "published_at": "2026-12-29T15:15:01+00:00"
     },
     {
       "title": "Small, quirky, needy: building language models from scratch [video]",
       "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
       "source": "hackernews",
       "score": 7.0,
-      "summary": "A CCC 2026 presentation demonstrates building a small, open‑source LLM with modest hardware, highlighting both technical methods and limitations.",
-      "reason": "The talk showcases a novel, low‑resource approach to training a 10 M‑parameter language model, which is relevant and useful for developers interested in DIY LLMs, but it is not a major breakthrough.",
+      "summary": "A recent CCC talk demonstrates building a small, open‑source LLM to explore democratized AI and model limitations.",
+      "reason": "The talk introduces a novel, low‑resource approach to training a 10 M‑parameter LLM via a simple Flask app, highlighting democratization and known linguistic gaps, which is valuable for engineers and researchers but not a paradigm‑shifting breakthrough.",
       "tags": [
         "language-models",
-        "LLM-training",
-        "open-source",
-        "AI-democratization"
+        "low‑resource‑training",
+        "AI‑democratization",
+        "LLM‑limitations"
       ],
       "published_at": "2026-12-29T16:30:26+00:00"
-    },
-    {
-      "title": "China's Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on price or availability (Jeffrey Kampman/Tom's Hardware)",
-      "url": "https://www.techmeme.com/261229/p21#a261229p21",
-      "source": "rss",
-      "score": 7.0,
-      "summary": "Moore Threads' S180 GPU promises massive VRAM and high performance, marking a notable but still uncertain entry into the consumer AI hardware market.",
-      "reason": "The announcement of a Chinese GPU with 96 GB VRAM and claimed RTX 5080‑class performance could affect the hardware landscape for gaming and local AI, offering a potentially competitive alternative, though lack of pricing and availability limits immediate impact.",
-      "tags": [
-        "GPU",
-        "Hardware",
-        "AI",
-        "China"
-      ],
-      "published_at": "2026-12-29T22:10:01+00:00"
-    },
-    {
-      "title": "An anonymous GitHub user posts a claimed AI-assisted proof of part of the Langlands program, math's \"grand unified theory\"; an ongoing audit has found no errors (Joseph Howlett/Scientific American)",
-      "url": "https://www.techmeme.com/261229/p16#a261229p16",
-      "source": "rss",
-      "score": 7.0,
-      "summary": "An anonymous GitHub user claims an AI‑generated proof of part of the Langlands program, sparking interest in AI‑assisted mathematics.",
-      "reason": "The claim of an AI‑assisted proof of a major mathematical program is notable for AI research and tool development, though the result is unverified and lacks technical depth, making it high‑value but not definitively groundbreaking.",
-      "tags": [
-        "AI",
-        "Mathematics",
-        "ProofAssistants",
-        "GitHub"
-      ],
-      "published_at": "2026-12-29T19:45:11+00:00"
-    },
-    {
-      "title": "Filing: SpaceX seeks FCC approval to launch Lunarlink, a 605-satellite constellation to provide communication services for operations on and near the moon (Loren Grush/Bloomberg)",
-      "url": "https://www.techmeme.com/261229/p14#a261229p14",
-      "source": "rss",
-      "score": 7.0,
-      "summary": "SpaceX seeks FCC approval for a large lunar satellite network, marking a notable step in lunar communications technology.",
-      "reason": "The announcement of SpaceX's planned 605‑satellite Lunarlink constellation is a significant industry development that could shape future lunar communications infrastructure, making it timely and valuable for tech‑focused readers, though its direct relevance to software engineering or AI is limited.",
-      "tags": [
-        "SpaceX",
-        "Satellite Communications",
-        "Lunar Exploration",
-        "Hardware"
-      ],
-      "published_at": "2026-12-29T17:45:00+00:00"
-    },
-    {
-      "title": "Claude Desktop's Umber Finch is the second undisclosed tracker Anthropic pulled after a backlash in 2026; in July, it removed a tool to identify users in China (Axios)",
-      "url": "https://www.techmeme.com/261229/p13#a261229p13",
-      "source": "rss",
-      "score": 7.0,
-      "summary": "Anthropic removed hidden trackers from Claude Desktop, sparking privacy concerns in the AI community.",
-      "reason": "The news highlights Anthropic's removal of undisclosed tracking components, raising privacy and surveillance concerns relevant to AI developers and users, though details are limited.",
-      "tags": [
-        "AI ethics",
-        "privacy",
-        "Anthropic",
-        "tracking"
-      ],
-      "published_at": "2026-12-29T16:50:01+00:00"
-    },
-    {
-      "title": "Sony is notifying PlayStation users of a privacy policy change, in effect since September 29, that lets it use personal info to train AI, with no clear opt-out (Jess Weatherbed/The Verge)",
-      "url": "https://www.techmeme.com/261229/p12#a261229p12",
-      "source": "rss",
-      "score": 7.0,
-      "summary": "Sony's new PlayStation privacy policy permits using user data for AI training without a clear opt‑out, prompting privacy and AI ethics concerns.",
-      "reason": "The news highlights a significant privacy policy shift allowing user data to train AI, raising important ethical and regulatory considerations for AI practitioners, though it lacks technical depth.",
-      "tags": [
-        "privacy",
-        "AI ethics",
-        "gaming",
-        "policy"
-      ],
-      "published_at": "2026-12-29T16:35:01+00:00"
     }
   ]
 }

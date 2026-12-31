@@ -1,158 +1,159 @@
 {
-  "generated_at": "2026-12-30T22:19:10.434648+00:00",
-  "total_fetched": 52,
+  "generated_at": "2026-12-31T13:18:38.848103+00:00",
+  "total_fetched": 53,
   "count": 10,
   "items": [
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "Allegations that Claude silently sends private conversation data to a third‑party tracker highlight important privacy and security implications for AI users.",
+      "reason": "The report raises serious privacy concerns about data collection by Anthropic's Claude service, which is relevant to developers and AI practitioners who may use the platform, prompting scrutiny of third‑party integrations and prompting discussion of alternatives.",
+      "tags": [
+        "privacy",
+        "AI ethics",
+        "Claude",
+        "data security"
+      ],
+      "published_at": "2026-12-31T08:50:46+00:00"
+    },
+    {
+      "title": "Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "NIST announces new aggressive timelines for moving away from vulnerable algorithms toward post‑quantum cryptography.",
+      "reason": "The article reports NIST’s updated post‑quantum cryptography transition schedule and deprecation timelines, a significant industry‑wide shift that software engineers and security practitioners need to act on promptly.",
+      "tags": [
+        "cryptography",
+        "post-quantum",
+        "security",
+        "standards"
+      ],
+      "published_at": "2026-12-30T22:47:32+00:00"
+    },
+    {
+      "title": "Documents show Chinese chipmakers rely heavily on foreign machinery and expertise; SemiAnalysis says China produced just five immersion DUV machines in 2026 (Eduardo Baptista/Reuters)",
+      "url": "https://www.techmeme.com/261231/p3#a261231p3",
+      "source": "rss",
+      "score": 8.0,
+      "summary": "Chinese chipmakers depend heavily on foreign gear, with only five domestic immersion DUV machines produced in 2026, underscoring a strategic hardware bottleneck.",
+      "reason": "The report highlights a critical supply‑chain vulnerability in China's semiconductor manufacturing, showing heavy reliance on foreign equipment and a very low domestic output of advanced immersion DUV tools, which impacts hardware availability for AI and computing workloads.",
+      "tags": [
+        "semiconductors",
+        "manufacturing",
+        "China",
+        "supply-chain",
+        "hardware"
+      ],
+      "published_at": "2026-12-31T06:15:03+00:00"
+    },
+    {
+      "title": "US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation (David DiMolfetta/Nextgov/FCW)",
+      "url": "https://www.techmeme.com/261230/p35#a261230p35",
+      "source": "rss",
+      "score": 8.0,
+      "summary": "US agencies warn that AI research exposes vulnerabilities in DSA, old Diffie‑Hellman groups, and pairing‑based cryptography, urging immediate mitigation.",
+      "reason": "The news highlights urgent security concerns about widely used cryptographic algorithms potentially weakened by AI, which is highly relevant for software engineers and AI practitioners needing to act quickly.",
+      "tags": [
+        "cryptography",
+        "security",
+        "AI",
+        "policy"
+      ],
+      "published_at": "2026-12-31T00:35:02+00:00"
+    },
+    {
+      "title": "Coinbase says an attacker stole ~$87.5M of its corporate funds on December 25 via a flaw in how it credits Solana deposits after testing the method for months (Stephen Alpher/CoinDesk)",
+      "url": "https://www.techmeme.com/261230/p33#a261230p33",
+      "source": "rss",
+      "score": 8.0,
+      "summary": "Coinbase lost $87.5 M after an attacker exploited a Solana deposit crediting bug, underscoring a significant security issue in crypto infrastructure.",
+      "reason": "The breach reveals a critical security flaw in a major crypto exchange's handling of Solana deposits, highlighting important software engineering and blockchain security concerns for the tech community.",
+      "tags": [
+        "security",
+        "cryptocurrency",
+        "blockchain",
+        "software engineering"
+      ],
+      "published_at": "2026-12-30T23:30:01+00:00"
+    },
+    {
+      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+      "source": "hackernews",
+      "score": 7.0,
+      "summary": "WhatsApp's new metadata collection raises concerns about the real security of its end‑to‑end encryption and reflects broader regulatory pressures on messaging platforms.",
+      "reason": "The article highlights recent changes to WhatsApp's metadata handling that affect end‑to‑end encryption, a topic directly relevant to security‑focused software engineers and the broader tech community, especially given the surrounding regulatory debate.",
+      "tags": [
+        "privacy",
+        "encryption",
+        "messaging",
+        "regulation"
+      ],
+      "published_at": "2026-12-31T06:05:35+00:00"
+    },
+    {
+      "title": "Computer, Please",
+      "url": "https://computerplease.dev/",
+      "source": "hackernews",
+      "score": 7.0,
+      "summary": "A new SSH‑key driven disposable server service offers quick dev environments, sparking security discussion but not a major industry shift.",
+      "reason": "The announcement introduces a novel, SSH‑based disposable server platform that could simplify dev environment provisioning, which is relevant to software engineers, but it is an incremental service rather than a paradigm‑shifting breakthrough.",
+      "tags": [
+        "cloud-computing",
+        "dev-environments",
+        "ssh",
+        "security"
+      ],
+      "published_at": "2026-12-31T01:19:32+00:00"
+    },
+    {
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "source": "hackernews",
+      "score": 7.0,
+      "summary": "A Sri Lankan group is training people to flood the UK with AI‑generated hateful material, raising concerns about AI‑driven disinformation and platform abuse.",
+      "reason": "The story highlights a coordinated misuse of AI-generated content to spread hate, a timely security and ethics issue relevant to AI practitioners, though it lacks technical depth.",
+      "tags": [
+        "AI ethics",
+        "disinformation",
+        "social media security",
+        "AI misuse"
+      ],
+      "published_at": "2026-12-31T09:16:33+00:00"
+    },
     {
       "title": "Ladybird is now available for Windows",
       "url": "https://ladybird.org/posts/windows-alpha/",
       "source": "hackernews",
-      "score": 8.0,
-      "summary": "Ladybird’s Windows launch presents a promising open‑source browser engine that may influence web embedding and Chromium alternatives.",
-      "reason": "The Windows release of the non‑Chromium Ladybird browser introduces a new, lightweight web engine that could affect embedding frameworks and alternatives to Chromium‑based stacks, offering notable technical interest for developers.",
+      "score": 7.0,
+      "summary": "Ladybird’s Windows alpha release offers a novel, lightweight web engine that could influence embedding and alternative desktop app development.",
+      "reason": "The announcement of Ladybird’s Windows release introduces a non‑Chromium browser engine with potential impact on embedding frameworks and alternative desktop app stacks, offering technical depth and relevance to software engineers, though it remains early‑stage and not yet a paradigm shift.",
       "tags": [
         "browser",
-        "web engine",
-        "open source",
+        "web-engine",
+        "open-source",
         "Windows",
         "embedding"
       ],
       "published_at": "2026-12-30T16:50:14+00:00"
     },
     {
-      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
-      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "California will require companies to provide a human support option, impacting AI chatbot deployment and customer‑service engineering.",
-      "reason": "The article reports a new California law mandating human customer support, directly affecting AI‑driven chatbots and the design of support systems, which is highly relevant to software engineers and AI practitioners building such services.",
-      "tags": [
-        "regulation",
-        "customer-support",
-        "AI-ethics"
-      ],
-      "published_at": "2026-12-30T14:15:09+00:00"
-    },
-    {
-      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "A presentation reveals new methods to identify terminal emulators via escape‑sequence behavior and response timing, offering useful security and engineering tools.",
-      "reason": "The talk introduces novel, practical techniques for fingerprinting terminal emulators—using Unicode width, cursor‑position latency, and crafted escape sequences—providing valuable security insights and tooling for developers and sysadmins.",
+      "title": "37signals says an internal key mistakenly left public for over a year let someone access data from ~76K accounts across Basecamp, HEY, Fizzy, and older products (Marcus Mendes/9to5Mac)",
+      "url": "https://www.techmeme.com/261231/p8#a261231p8",
+      "source": "rss",
+      "score": 7.0,
+      "summary": "A public internal key exposed data from ~76K 37signals accounts, stressing the importance of secure key handling.",
+      "reason": "The breach highlights critical security practices for SaaS developers and underscores the impact of secret management failures, making it timely and valuable for software engineers.",
       "tags": [
         "security",
-        "terminal-emulators",
-        "fingerprinting",
-        "open-source",
-        "systems"
+        "data breach",
+        "software engineering",
+        "SaaS"
       ],
-      "published_at": "2026-12-30T13:37:33+00:00"
-    },
-    {
-      "title": "Sources: Intel discussed investing in data center CPU startup RosaicLabs and plans to give it access to some Intel technology to boost its chip development (The Information)",
-      "url": "https://www.techmeme.com/261230/p23#a261230p23",
-      "source": "rss",
-      "score": 8.0,
-      "summary": "Intel plans to invest in and provide technology to data‑center CPU startup RosaicLabs, signaling a notable industry development.",
-      "reason": "The news reveals Intel's strategic move to invest in and share technology with a data‑center CPU startup, indicating potential shifts in the server hardware landscape that are relevant to engineers and AI practitioners.",
-      "tags": [
-        "hardware",
-        "data center",
-        "CPU",
-        "Intel",
-        "industry"
-      ],
-      "published_at": "2026-12-30T14:25:02+00:00"
-    },
-    {
-      "title": "SpaceX used Anthropic AI to train Grok",
-      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "source": "hackernews",
-      "score": 7.0,
-      "summary": "SpaceX’s reported use of Anthropic’s AI to train its Grok model highlights significant industry and legal considerations for AI deployment.",
-      "reason": "The story links a major aerospace firm with a leading AI model provider, raising notable technical and legal implications for AI deployment and model distillation, which is relevant to software engineers and AI practitioners, though details are somewhat unclear.",
-      "tags": [
-        "AI",
-        "Industry",
-        "Legal",
-        "ModelDistillation",
-        "SpaceX"
-      ],
-      "published_at": "2026-12-30T18:09:34+00:00"
-    },
-    {
-      "title": "Mozilla's CEO says Firefox gained 8M+ users from EU DMA choice screens and lost 1M to a Windows 11 prompt pushing Edge; Mozilla aims for $800M+ in 2027 revenue (Jim Edwards/Fortune)",
-      "url": "https://www.techmeme.com/261230/p27#a261230p27",
-      "source": "rss",
-      "score": 7.0,
-      "summary": "Mozilla reports user gains from EU DMA prompts and losses to Windows defaults, outlining a $800M revenue target for 2027.",
-      "reason": "The news highlights the impact of EU's DMA regulations on browser market share and Mozilla's strategic revenue goals, which is relevant for developers tracking platform trends, though it lacks deep technical detail.",
-      "tags": [
-        "browsers",
-        "antitrust",
-        "market-dynamics"
-      ],
-      "published_at": "2026-12-30T16:40:04+00:00"
-    },
-    {
-      "title": "India's Enforcement Directorate accuses local crypto exchange CoinSwitch of conducting ~$5B in cross-border transactions in violation of foreign exchange laws (Shaurya Malwa/CoinDesk)",
-      "url": "https://www.techmeme.com/261230/p25#a261230p25",
-      "source": "rss",
-      "score": 7.0,
-      "summary": "India's Enforcement Directorate alleges CoinSwitch handled $5 B in illegal cross‑border crypto transactions, a notable industry‑wide regulatory development.",
-      "reason": "Significant regulatory action against a major Indian crypto exchange, highlighting legal risks and market impact for fintech and crypto developers.",
-      "tags": [
-        "cryptocurrency",
-        "regulation",
-        "fintech"
-      ],
-      "published_at": "2026-12-30T15:35:02+00:00"
-    },
-    {
-      "title": "How a 2020 SEC rule change that removed requirements to name customers accounting for 10%+ of revenue obscured AI circular financing and concentration risks (Jonathan Weil/Wall Street Journal)",
-      "url": "https://www.techmeme.com/261230/p22#a261230p22",
-      "source": "rss",
-      "score": 7.0,
-      "summary": "A 2020 SEC rule change that hides major AI customer details raises new financing and concentration risk concerns.",
-      "reason": "The article highlights a recent regulatory insight affecting AI financing transparency, which is valuable for industry stakeholders but not a technical breakthrough.",
-      "tags": [
-        "AI",
-        "finance",
-        "regulation",
-        "industry-risk"
-      ],
-      "published_at": "2026-12-30T14:10:14+00:00"
-    },
-    {
-      "title": "NRG signs a 15-year deal to supply ~1GW of power to an unnamed AI hyperscaler from a planned $3.2B Texas gas plant and is in talks to supply another 2.4GW (Pranav Mathur/Reuters)",
-      "url": "https://www.techmeme.com/261230/p21#a261230p21",
-      "source": "rss",
-      "score": 7.0,
-      "summary": "NRG signs a 15‑year, ~1 GW power contract for an AI hyperscaler, highlighting growing energy needs for AI data centers.",
-      "reason": "The news reveals a large, long‑term power supply deal for an AI hyperscaler, indicating significant scaling of AI compute capacity and infrastructure, which is highly relevant to the AI and cloud industry, though it lacks deep technical detail.",
-      "tags": [
-        "AI infrastructure",
-        "cloud computing",
-        "data center power",
-        "energy industry"
-      ],
-      "published_at": "2026-12-30T13:30:01+00:00"
-    },
-    {
-      "title": "US AI labs remain vulnerable to IP exfiltration, including algorithmic secrets, codebases, and training pipelines, and such thefts might help China catch up (Redwood Research)",
-      "url": "https://www.techmeme.com/261230/p18#a261230p18",
-      "source": "rss",
-      "score": 7.0,
-      "summary": "US AI labs face IP theft risks that could narrow the US‑China AI gap, a notable security concern for the tech community.",
-      "reason": "The report highlights a significant security risk to US AI research that could affect competitive dynamics with China, making it timely and relevant for engineers and AI practitioners, though it does not present a technical breakthrough.",
-      "tags": [
-        "AI security",
-        "IP theft",
-        "US‑China competition",
-        "Machine learning industry"
-      ],
-      "published_at": "2026-12-30T12:15:00+00:00"
+      "published_at": "2026-12-31T11:25:00+00:00"
     }
   ]
 }

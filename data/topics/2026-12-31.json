@@ -1,0 +1,159 @@
+{
+  "generated_at": "2026-12-31T13:18:38.848103+00:00",
+  "total_fetched": 53,
+  "count": 10,
+  "items": [
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "Allegations that Claude silently sends private conversation data to a third‑party tracker highlight important privacy and security implications for AI users.",
+      "reason": "The report raises serious privacy concerns about data collection by Anthropic's Claude service, which is relevant to developers and AI practitioners who may use the platform, prompting scrutiny of third‑party integrations and prompting discussion of alternatives.",
+      "tags": [
+        "privacy",
+        "AI ethics",
+        "Claude",
+        "data security"
+      ],
+      "published_at": "2026-12-31T08:50:46+00:00"
+    },
+    {
+      "title": "Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "NIST announces new aggressive timelines for moving away from vulnerable algorithms toward post‑quantum cryptography.",
+      "reason": "The article reports NIST’s updated post‑quantum cryptography transition schedule and deprecation timelines, a significant industry‑wide shift that software engineers and security practitioners need to act on promptly.",
+      "tags": [
+        "cryptography",
+        "post-quantum",
+        "security",
+        "standards"
+      ],
+      "published_at": "2026-12-30T22:47:32+00:00"
+    },
+    {
+      "title": "Documents show Chinese chipmakers rely heavily on foreign machinery and expertise; SemiAnalysis says China produced just five immersion DUV machines in 2026 (Eduardo Baptista/Reuters)",
+      "url": "https://www.techmeme.com/261231/p3#a261231p3",
+      "source": "rss",
+      "score": 8.0,
+      "summary": "Chinese chipmakers depend heavily on foreign gear, with only five domestic immersion DUV machines produced in 2026, underscoring a strategic hardware bottleneck.",
+      "reason": "The report highlights a critical supply‑chain vulnerability in China's semiconductor manufacturing, showing heavy reliance on foreign equipment and a very low domestic output of advanced immersion DUV tools, which impacts hardware availability for AI and computing workloads.",
+      "tags": [
+        "semiconductors",
+        "manufacturing",
+        "China",
+        "supply-chain",
+        "hardware"
+      ],
+      "published_at": "2026-12-31T06:15:03+00:00"
+    },
+    {
+      "title": "US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation (David DiMolfetta/Nextgov/FCW)",
+      "url": "https://www.techmeme.com/261230/p35#a261230p35",
+      "source": "rss",
+      "score": 8.0,
+      "summary": "US agencies warn that AI research exposes vulnerabilities in DSA, old Diffie‑Hellman groups, and pairing‑based cryptography, urging immediate mitigation.",
+      "reason": "The news highlights urgent security concerns about widely used cryptographic algorithms potentially weakened by AI, which is highly relevant for software engineers and AI practitioners needing to act quickly.",
+      "tags": [
+        "cryptography",
+        "security",
+        "AI",
+        "policy"
+      ],
+      "published_at": "2026-12-31T00:35:02+00:00"
+    },
+    {
+      "title": "Coinbase says an attacker stole ~$87.5M of its corporate funds on December 25 via a flaw in how it credits Solana deposits after testing the method for months (Stephen Alpher/CoinDesk)",
+      "url": "https://www.techmeme.com/261230/p33#a261230p33",
+      "source": "rss",
+      "score": 8.0,
+      "summary": "Coinbase lost $87.5 M after an attacker exploited a Solana deposit crediting bug, underscoring a significant security issue in crypto infrastructure.",
+      "reason": "The breach reveals a critical security flaw in a major crypto exchange's handling of Solana deposits, highlighting important software engineering and blockchain security concerns for the tech community.",
+      "tags": [
+        "security",
+        "cryptocurrency",
+        "blockchain",
+        "software engineering"
+      ],
+      "published_at": "2026-12-30T23:30:01+00:00"
+    },
+    {
+      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+      "source": "hackernews",
+      "score": 7.0,
+      "summary": "WhatsApp's new metadata collection raises concerns about the real security of its end‑to‑end encryption and reflects broader regulatory pressures on messaging platforms.",
+      "reason": "The article highlights recent changes to WhatsApp's metadata handling that affect end‑to‑end encryption, a topic directly relevant to security‑focused software engineers and the broader tech community, especially given the surrounding regulatory debate.",
+      "tags": [
+        "privacy",
+        "encryption",
+        "messaging",
+        "regulation"
+      ],
+      "published_at": "2026-12-31T06:05:35+00:00"
+    },
+    {
+      "title": "Computer, Please",
+      "url": "https://computerplease.dev/",
+      "source": "hackernews",
+      "score": 7.0,
+      "summary": "A new SSH‑key driven disposable server service offers quick dev environments, sparking security discussion but not a major industry shift.",
+      "reason": "The announcement introduces a novel, SSH‑based disposable server platform that could simplify dev environment provisioning, which is relevant to software engineers, but it is an incremental service rather than a paradigm‑shifting breakthrough.",
+      "tags": [
+        "cloud-computing",
+        "dev-environments",
+        "ssh",
+        "security"
+      ],
+      "published_at": "2026-12-31T01:19:32+00:00"
+    },
+    {
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "source": "hackernews",
+      "score": 7.0,
+      "summary": "A Sri Lankan group is training people to flood the UK with AI‑generated hateful material, raising concerns about AI‑driven disinformation and platform abuse.",
+      "reason": "The story highlights a coordinated misuse of AI-generated content to spread hate, a timely security and ethics issue relevant to AI practitioners, though it lacks technical depth.",
+      "tags": [
+        "AI ethics",
+        "disinformation",
+        "social media security",
+        "AI misuse"
+      ],
+      "published_at": "2026-12-31T09:16:33+00:00"
+    },
+    {
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "source": "hackernews",
+      "score": 7.0,
+      "summary": "Ladybird’s Windows alpha release offers a novel, lightweight web engine that could influence embedding and alternative desktop app development.",
+      "reason": "The announcement of Ladybird’s Windows release introduces a non‑Chromium browser engine with potential impact on embedding frameworks and alternative desktop app stacks, offering technical depth and relevance to software engineers, though it remains early‑stage and not yet a paradigm shift.",
+      "tags": [
+        "browser",
+        "web-engine",
+        "open-source",
+        "Windows",
+        "embedding"
+      ],
+      "published_at": "2026-12-30T16:50:14+00:00"
+    },
+    {
+      "title": "37signals says an internal key mistakenly left public for over a year let someone access data from ~76K accounts across Basecamp, HEY, Fizzy, and older products (Marcus Mendes/9to5Mac)",
+      "url": "https://www.techmeme.com/261231/p8#a261231p8",
+      "source": "rss",
+      "score": 7.0,
+      "summary": "A public internal key exposed data from ~76K 37signals accounts, stressing the importance of secure key handling.",
+      "reason": "The breach highlights critical security practices for SaaS developers and underscores the impact of secret management failures, making it timely and valuable for software engineers.",
+      "tags": [
+        "security",
+        "data breach",
+        "software engineering",
+        "SaaS"
+      ],
+      "published_at": "2026-12-31T11:25:00+00:00"
+    }
+  ]
+}

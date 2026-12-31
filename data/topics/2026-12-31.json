@@ -1,159 +1,159 @@
 {
-  "generated_at": "2026-12-31T13:18:38.848103+00:00",
-  "total_fetched": 53,
+  "generated_at": "2026-12-31T21:59:09.361439+00:00",
+  "total_fetched": 28,
   "count": 10,
   "items": [
+    {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "River‑1‑Base introduces a sizable open‑weight LLM that could impact open‑source AI development and tooling.",
+      "reason": "The release of a 2.66 T‑parameter open‑weight model is a notable development for the AI/ML community, offering a large, publicly accessible model that can be leveraged for software‑engineering tasks and research, though it is not a paradigm‑shifting breakthrough.",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "machine-learning",
+        "software-engineering"
+      ],
+      "published_at": "2026-12-31T18:35:42+00:00"
+    },
     {
       "title": "Claude Sift Beacon Evidence",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "Allegations that Claude silently sends private conversation data to a third‑party tracker highlight important privacy and security implications for AI users.",
-      "reason": "The report raises serious privacy concerns about data collection by Anthropic's Claude service, which is relevant to developers and AI practitioners who may use the platform, prompting scrutiny of third‑party integrations and prompting discussion of alternatives.",
+      "summary": "Claude Desktop was found sending private conversation titles to Sift via a cloaked subdomain, raising significant privacy and security concerns.",
+      "reason": "The report uncovers a privacy breach where Claude Desktop leaks plaintext chat titles to a third‑party fraud tracker, a serious security concern for AI product users and developers, warranting prompt attention.",
       "tags": [
         "privacy",
-        "AI ethics",
-        "Claude",
-        "data security"
-      ],
-      "published_at": "2026-12-31T08:50:46+00:00"
-    },
-    {
-      "title": "Cryptographic Algorithm Transitions",
-      "url": "https://csrc.nist.gov/projects/crypto-transitions",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "NIST announces new aggressive timelines for moving away from vulnerable algorithms toward post‑quantum cryptography.",
-      "reason": "The article reports NIST’s updated post‑quantum cryptography transition schedule and deprecation timelines, a significant industry‑wide shift that software engineers and security practitioners need to act on promptly.",
-      "tags": [
-        "cryptography",
-        "post-quantum",
-        "security",
-        "standards"
-      ],
-      "published_at": "2026-12-30T22:47:32+00:00"
-    },
-    {
-      "title": "Documents show Chinese chipmakers rely heavily on foreign machinery and expertise; SemiAnalysis says China produced just five immersion DUV machines in 2026 (Eduardo Baptista/Reuters)",
-      "url": "https://www.techmeme.com/261231/p3#a261231p3",
-      "source": "rss",
-      "score": 8.0,
-      "summary": "Chinese chipmakers depend heavily on foreign gear, with only five domestic immersion DUV machines produced in 2026, underscoring a strategic hardware bottleneck.",
-      "reason": "The report highlights a critical supply‑chain vulnerability in China's semiconductor manufacturing, showing heavy reliance on foreign equipment and a very low domestic output of advanced immersion DUV tools, which impacts hardware availability for AI and computing workloads.",
-      "tags": [
-        "semiconductors",
-        "manufacturing",
-        "China",
-        "supply-chain",
-        "hardware"
-      ],
-      "published_at": "2026-12-31T06:15:03+00:00"
-    },
-    {
-      "title": "US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation (David DiMolfetta/Nextgov/FCW)",
-      "url": "https://www.techmeme.com/261230/p35#a261230p35",
-      "source": "rss",
-      "score": 8.0,
-      "summary": "US agencies warn that AI research exposes vulnerabilities in DSA, old Diffie‑Hellman groups, and pairing‑based cryptography, urging immediate mitigation.",
-      "reason": "The news highlights urgent security concerns about widely used cryptographic algorithms potentially weakened by AI, which is highly relevant for software engineers and AI practitioners needing to act quickly.",
-      "tags": [
-        "cryptography",
-        "security",
         "AI",
-        "policy"
+        "security",
+        "Anthropic",
+        "data‑tracking"
       ],
-      "published_at": "2026-12-31T00:35:02+00:00"
+      "published_at": "2026-12-31T16:22:24+00:00"
     },
     {
-      "title": "Coinbase says an attacker stole ~$87.5M of its corporate funds on December 25 via a flaw in how it credits Solana deposits after testing the method for months (Stephen Alpher/CoinDesk)",
-      "url": "https://www.techmeme.com/261230/p33#a261230p33",
+      "title": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature (Tibo/@thsottiaux)",
+      "url": "https://www.techmeme.com/261231/p16#a261231p16",
       "source": "rss",
       "score": 8.0,
-      "summary": "Coinbase lost $87.5 M after an attacker exploited a Solana deposit crediting bug, underscoring a significant security issue in crypto infrastructure.",
-      "reason": "The breach reveals a critical security flaw in a major crypto exchange's handling of Solana deposits, highlighting important software engineering and blockchain security concerns for the tech community.",
+      "summary": "OpenAI disclosed and patched a bug that sent local code changes to its servers despite analytics being off, highlighting a privacy concern for Codex users.",
+      "reason": "The bug disclosure reveals a privacy breach in OpenAI's Codex app that could affect many developers, and the prompt fix is important for users relying on code generation tools.",
       "tags": [
-        "security",
-        "cryptocurrency",
-        "blockchain",
+        "OpenAI",
+        "Codex",
+        "privacy",
         "software engineering"
       ],
-      "published_at": "2026-12-30T23:30:01+00:00"
+      "published_at": "2026-12-31T19:15:03+00:00"
     },
     {
-      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
-      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
-      "source": "hackernews",
-      "score": 7.0,
-      "summary": "WhatsApp's new metadata collection raises concerns about the real security of its end‑to‑end encryption and reflects broader regulatory pressures on messaging platforms.",
-      "reason": "The article highlights recent changes to WhatsApp's metadata handling that affect end‑to‑end encryption, a topic directly relevant to security‑focused software engineers and the broader tech community, especially given the surrounding regulatory debate.",
-      "tags": [
-        "privacy",
-        "encryption",
-        "messaging",
-        "regulation"
-      ],
-      "published_at": "2026-12-31T06:05:35+00:00"
-    },
-    {
-      "title": "Computer, Please",
-      "url": "https://computerplease.dev/",
-      "source": "hackernews",
-      "score": 7.0,
-      "summary": "A new SSH‑key driven disposable server service offers quick dev environments, sparking security discussion but not a major industry shift.",
-      "reason": "The announcement introduces a novel, SSH‑based disposable server platform that could simplify dev environment provisioning, which is relevant to software engineers, but it is an incremental service rather than a paradigm‑shifting breakthrough.",
-      "tags": [
-        "cloud-computing",
-        "dev-environments",
-        "ssh",
-        "security"
-      ],
-      "published_at": "2026-12-31T01:19:32+00:00"
-    },
-    {
-      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-      "source": "hackernews",
-      "score": 7.0,
-      "summary": "A Sri Lankan group is training people to flood the UK with AI‑generated hateful material, raising concerns about AI‑driven disinformation and platform abuse.",
-      "reason": "The story highlights a coordinated misuse of AI-generated content to spread hate, a timely security and ethics issue relevant to AI practitioners, though it lacks technical depth.",
-      "tags": [
-        "AI ethics",
-        "disinformation",
-        "social media security",
-        "AI misuse"
-      ],
-      "published_at": "2026-12-31T09:16:33+00:00"
-    },
-    {
-      "title": "Ladybird is now available for Windows",
-      "url": "https://ladybird.org/posts/windows-alpha/",
-      "source": "hackernews",
-      "score": 7.0,
-      "summary": "Ladybird’s Windows alpha release offers a novel, lightweight web engine that could influence embedding and alternative desktop app development.",
-      "reason": "The announcement of Ladybird’s Windows release introduces a non‑Chromium browser engine with potential impact on embedding frameworks and alternative desktop app stacks, offering technical depth and relevance to software engineers, though it remains early‑stage and not yet a paradigm shift.",
-      "tags": [
-        "browser",
-        "web-engine",
-        "open-source",
-        "Windows",
-        "embedding"
-      ],
-      "published_at": "2026-12-30T16:50:14+00:00"
-    },
-    {
-      "title": "37signals says an internal key mistakenly left public for over a year let someone access data from ~76K accounts across Basecamp, HEY, Fizzy, and older products (Marcus Mendes/9to5Mac)",
-      "url": "https://www.techmeme.com/261231/p8#a261231p8",
+      "title": "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics (Clark Holton/Mooth)",
+      "url": "https://www.techmeme.com/261231/p15#a261231p15",
       "source": "rss",
-      "score": 7.0,
-      "summary": "A public internal key exposed data from ~76K 37signals accounts, stressing the importance of secure key handling.",
-      "reason": "The breach highlights critical security practices for SaaS developers and underscores the impact of secret management failures, making it timely and valuable for software engineers.",
+      "score": 8.0,
+      "summary": "ChatGPT's Mac app was found to leak uncommitted and untracked Git code to OpenAI despite privacy settings, raising security concerns for developers.",
+      "reason": "Reveals a significant privacy breach in a widely used AI developer tool, directly affecting software engineers who rely on ChatGPT for code assistance.",
       "tags": [
         "security",
-        "data breach",
-        "software engineering",
-        "SaaS"
+        "privacy",
+        "developer-tools",
+        "AI",
+        "OpenAI"
       ],
-      "published_at": "2026-12-31T11:25:00+00:00"
+      "published_at": "2026-12-31T19:10:01+00:00"
+    },
+    {
+      "title": "In a security notice sent to a partner, Datadog says hackers breached a Datadog system earlier this week and accessed sensitive information, including API keys (Stephanie Palazzolo/The Information)",
+      "url": "https://www.techmeme.com/261231/p13#a261231p13",
+      "source": "rss",
+      "score": 8.0,
+      "summary": "Datadog disclosed a breach that exposed API keys, a critical alert for developers and operators using its services.",
+      "reason": "The Datadog breach is a timely security incident affecting a widely used monitoring platform, making it highly relevant for software engineers, DevOps, and AI infrastructure teams who need to assess risk and respond quickly.",
+      "tags": [
+        "security",
+        "cloud-monitoring",
+        "devops"
+      ],
+      "published_at": "2026-12-31T17:55:00+00:00"
+    },
+    {
+      "title": "Performance Prompts",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "source": "hackernews",
+      "score": 7.0,
+      "summary": "The article explores using LLM prompts to identify and improve performance bottlenecks, highlighting limitations and a new profiling tool, which is useful for software engineers and AI practitioners.",
+      "reason": "Introduces novel use of LLM prompts for performance profiling and discusses practical challenges and tooling, offering valuable insight for developers but not a paradigm‑shifting breakthrough.",
+      "tags": [
+        "performance",
+        "LLM",
+        "profiling",
+        "devtools"
+      ],
+      "published_at": "2026-12-31T12:15:39+00:00"
+    },
+    {
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "source": "hackernews",
+      "score": 7.0,
+      "summary": "A discussion of using Qwen models and quantization for local inference on Macs, offering practical insights for developers.",
+      "reason": "The piece discusses practical aspects of running LLMs locally on Mac hardware, including model choice and quantization, which is relevant to developers but not a major breakthrough; community debate adds useful context.",
+      "tags": [
+        "local inference",
+        "quantization",
+        "Mac hardware",
+        "LLM deployment"
+      ],
+      "published_at": "2026-12-31T14:04:36+00:00"
+    },
+    {
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "source": "hackernews",
+      "score": 7.0,
+      "summary": "A potentially massive new AI model, Grok 5, is discussed, offering high relevance but limited verification.",
+      "reason": "The announcement of a 1.8‑trillion‑parameter transformer model trained on 100 trillion tokens could be a major development for AI and ML practitioners, but the lack of detailed technical evidence and the questionable source introduce uncertainty, placing it in the high‑value range rather than groundbreaking.",
+      "tags": [
+        "large-language-model",
+        "transformer",
+        "machine-learning",
+        "AI",
+        "industry-news"
+      ],
+      "published_at": "2026-12-31T20:43:39+00:00"
+    },
+    {
+      "title": "Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta (Zac Hall/9to5Mac)",
+      "url": "https://www.techmeme.com/261231/p21#a261231p21",
+      "source": "rss",
+      "score": 7.0,
+      "summary": "Grok 5 beta launches with faster replies and beta pricing for Ultra subscribers.",
+      "reason": "The announcement of Grok 5 beta with faster response times and new pricing is relevant to AI developers and engineers, offering timely insight into a forthcoming model, though it is not a major breakthrough.",
+      "tags": [
+        "AI",
+        "large-language-models",
+        "pricing",
+        "performance"
+      ],
+      "published_at": "2026-12-31T21:20:01+00:00"
+    },
+    {
+      "title": "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal)",
+      "url": "https://www.techmeme.com/261231/p17#a261231p17",
+      "source": "rss",
+      "score": 7.0,
+      "summary": "US government moves to acquire up to 10% of AI air‑traffic startup ASI after its $875 M FAA contract win.",
+      "reason": "The news reports a significant government stake in an AI startup that secured a large FAA contract, indicating notable industry impact and policy relevance, though it is not a technical breakthrough.",
+      "tags": [
+        "AI",
+        "Air Traffic Management",
+        "Government Investment",
+        "Startup Funding"
+      ],
+      "published_at": "2026-12-31T19:35:01+00:00"
     }
   ]
 }

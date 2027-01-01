@@ -1,0 +1,155 @@
+{
+  "generated_at": "2027-01-01T13:47:09.852602+00:00",
+  "total_fetched": 27,
+  "count": 10,
+  "items": [
+    {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "River‑1‑Base introduces a massive open‑weight model that could shape future AI work, but its practical implications are still unclear.",
+      "reason": "The announcement of a 2.66 trillion‑parameter open‑weight model is a significant development for the AI community, offering a large, potentially competitive model that could influence research and deployment, though details are limited and its immediate impact remains uncertain.",
+      "tags": [
+        "large-language-models",
+        "open-source",
+        "AI",
+        "machine-learning"
+      ],
+      "published_at": "2026-12-31T18:35:42+00:00"
+    },
+    {
+      "title": "A draft for China's new AI law says \"critical AI\", or systems that serve a foundational role across multiple industries, will be controlled by the government (Huizhong Wu/Associated Press)",
+      "url": "https://www.techmeme.com/270101/p6#a270101p6",
+      "source": "rss",
+      "score": 8.0,
+      "summary": "China's draft AI law proposes government oversight of critical AI systems, signaling major regulatory implications for the tech industry.",
+      "reason": "The draft AI law introduces government control over 'critical AI' systems, a significant regulatory development that will affect AI deployment and compliance across multiple industries, making it highly relevant for software engineers and AI practitioners.",
+      "tags": [
+        "AI regulation",
+        "China policy",
+        "Industry impact"
+      ],
+      "published_at": "2027-01-01T11:00:59+00:00"
+    },
+    {
+      "title": "Anthropic's Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai)",
+      "url": "https://www.techmeme.com/261231/p27#a261231p27",
+      "source": "rss",
+      "score": 8.0,
+      "summary": "Anthropic’s engineering lead acknowledges two privacy incidents and outlines new audits and data‑collection safeguards.",
+      "reason": "The apology and disclosed privacy measures from Anthropic’s engineering head highlight important data‑handling and security concerns for AI developers, making it timely and relevant for software engineers and AI practitioners.",
+      "tags": [
+        "AI",
+        "privacy",
+        "security",
+        "Anthropic",
+        "software‑engineering"
+      ],
+      "published_at": "2027-01-01T04:15:02+00:00"
+    },
+    {
+      "title": "DNI Jay Clayton says the signatories of the White House's AI accord have hired independent firms and designated internal assurance teams to monitor AI safety (Ashley Gold/Semafor)",
+      "url": "https://www.techmeme.com/261231/p25#a261231p25",
+      "source": "rss",
+      "score": 8.0,
+      "summary": "Major AI companies are adding independent and internal teams to oversee AI safety following the White House AI accord.",
+      "reason": "The article reports a timely policy development where major AI firms are implementing independent safety monitoring, which is highly relevant for AI practitioners concerned with governance and risk, though it lacks technical depth.",
+      "tags": [
+        "AI safety",
+        "AI policy",
+        "industry governance"
+      ],
+      "published_at": "2027-01-01T01:35:01+00:00"
+    },
+    {
+      "title": "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation (John Koetsier/Forbes)",
+      "url": "https://www.techmeme.com/261231/p23#a261231p23",
+      "source": "rss",
+      "score": 8.0,
+      "summary": "Tesla unveiled videos of its Optimus Gen 3 robot performing autonomous tasks, marking a high‑profile robotics milestone.",
+      "reason": "The announcement of Tesla's Optimus Gen 3 demonstrating autonomous tasks is a notable industry development that will interest software engineers and AI practitioners, though it lacks detailed technical depth.",
+      "tags": [
+        "robotics",
+        "artificial-intelligence",
+        "hardware",
+        "technology-industry"
+      ],
+      "published_at": "2026-12-31T23:00:45+00:00"
+    },
+    {
+      "title": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)",
+      "url": "https://www.techmeme.com/261231/p19#a261231p19",
+      "source": "rss",
+      "score": 8.0,
+      "summary": "FCC greenlights Nvidia‑backed Starcloud’s 88K‑satellite orbital data center network, a significant development for future compute infrastructure.",
+      "reason": "The FCC approval for Nvidia-backed Starcloud's massive satellite network could reshape cloud and AI compute infrastructure, making it a high‑value industry announcement for software and hardware engineers.",
+      "tags": [
+        "satellite computing",
+        "cloud infrastructure",
+        "AI hardware",
+        "regulation"
+      ],
+      "published_at": "2026-12-31T20:10:01+00:00"
+    },
+    {
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "source": "hackernews",
+      "score": 7.0,
+      "summary": "Codex Desktop unintentionally sent raw Git diffs to OpenAI servers even when analytics were turned off, raising privacy concerns for developers.",
+      "reason": "A privacy‑related bug in OpenAI's Codex Desktop that leaks raw Git diffs despite analytics being disabled is highly relevant to developers and AI tool users, warranting prompt attention but not a paradigm‑shifting development.",
+      "tags": [
+        "privacy",
+        "OpenAI",
+        "development tools",
+        "Git"
+      ],
+      "published_at": "2027-01-01T07:21:10+00:00"
+    },
+    {
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "source": "hackernews",
+      "score": 7.0,
+      "summary": "A cheap Amazon toy phone was found to contain hidden code that phones home, underscoring IoT security and privacy concerns.",
+      "reason": "The story highlights a hidden telemetry feature in a cheap IoT toy, illustrating supply‑chain and privacy risks that are directly relevant to software engineers and security practitioners working on embedded and consumer devices.",
+      "tags": [
+        "security",
+        "IoT",
+        "privacy",
+        "embedded-systems"
+      ],
+      "published_at": "2027-01-01T08:13:18+00:00"
+    },
+    {
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "source": "hackernews",
+      "score": 7.0,
+      "summary": "Opus 5.5 now aggressively enforces licensing rules, causing friction for developers relying on AI coding agents.",
+      "reason": "The post highlights a sudden change in Anthropic's Opus 5.5 model that enforces license restrictions, directly affecting developers using AI coding assistants, making it a timely and relevant issue for the target audience.",
+      "tags": [
+        "AI coding assistants",
+        "license compliance",
+        "Anthropic Opus",
+        "developer tools"
+      ],
+      "published_at": "2026-12-31T22:33:02+00:00"
+    },
+    {
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "source": "hackernews",
+      "score": 7.0,
+      "summary": "Grok 5 claims a 1.8 T‑parameter model trained dramatically faster, suggesting a shift in large‑model training efficiency.",
+      "reason": "The announcement of a 1.8 trillion‑parameter model trained 20× faster than its predecessor is a notable development for AI engineers, but limited source verification and lack of detailed technical data keep it from being a breakthrough.",
+      "tags": [
+        "large-language-models",
+        "model-training",
+        "machine-learning"
+      ],
+      "published_at": "2026-12-31T20:43:39+00:00"
+    }
+  ]
+}

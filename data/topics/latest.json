@@ -1,20 +1,34 @@
 {
-  "generated_at": "2027-01-01T22:25:37.258073+00:00",
-  "total_fetched": 48,
-  "count": 7,
+  "generated_at": "2027-01-02T12:26:28.022175+00:00",
+  "total_fetched": 55,
+  "count": 10,
   "items": [
+    {
+      "title": "EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders' bargaining power in negotiations with AI labs over training data (Barbara Moens/Financial Times)",
+      "url": "https://www.techmeme.com/270102/p2#a270102p2",
+      "source": "rss",
+      "score": 8.0,
+      "summary": "EU officials are considering copyright law changes to give rights holders more leverage in AI training data negotiations, a move that could reshape AI data practices.",
+      "reason": "The news reports a potential EU policy shift affecting AI training data licensing, which could significantly impact AI labs, developers, and the broader tech industry, making it highly relevant and timely for the target audience.",
+      "tags": [
+        "AI policy",
+        "copyright law",
+        "training data"
+      ],
+      "published_at": "2027-01-02T06:01:35+00:00"
+    },
     {
       "title": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI)",
       "url": "https://www.techmeme.com/270101/p13#a270101p13",
       "source": "rss",
       "score": 8.0,
-      "summary": "Arcee AI releases open-weight 426B‑parameter Neo‑Flash and 206B‑parameter Neo‑Lite models, highlighting rapid training and large‑scale capabilities.",
-      "reason": "The announcement of open-weight, multi‑hundred‑billion‑parameter models with fast training times is a notable development for the open‑source AI community, offering new research and deployment opportunities.",
+      "summary": "Arcee AI announced open-weight 426B‑parameter Neo‑Flash and 206B‑parameter Neo‑Lite models, highlighting rapid training and large‑scale capabilities.",
+      "reason": "The release of open-weight, multi‑hundred‑billion‑parameter models with fast training times is a notable development for the AI community, offering valuable resources for research and engineering, though it is not a paradigm‑shifting breakthrough.",
       "tags": [
         "large-language-models",
         "open-source",
-        "machine-learning",
-        "AI"
+        "AI",
+        "model-release"
       ],
       "published_at": "2027-01-01T20:45:45+00:00"
     },
@@ -23,92 +37,120 @@
       "url": "https://www.techmeme.com/270101/p12#a270101p12",
       "source": "rss",
       "score": 8.0,
-      "summary": "New state tech laws on data centers, age checks, and AI safety are timely and important for tech professionals to understand upcoming compliance obligations.",
-      "reason": "The article outlines new state regulations affecting data centers, OS-level age verification, AI safety, and child-focused feeds, which are highly relevant for software engineers and AI practitioners needing to adapt to compliance requirements.",
+      "summary": "A timely overview of new state tech laws on data centers, OS‑level age checks, AI safety, and kids' feeds that will impact software and AI deployments.",
+      "reason": "The article summarizes upcoming state regulations that directly affect software development, data center operations, AI safety, and age verification, making it highly relevant and time‑sensitive for engineers and AI practitioners.",
       "tags": [
         "regulation",
         "AI safety",
-        "data centers",
+        "software engineering",
         "privacy"
       ],
       "published_at": "2027-01-01T19:15:36+00:00"
     },
     {
-      "title": "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support)",
-      "url": "https://www.techmeme.com/270101/p10#a270101p10",
-      "source": "rss",
-      "score": 8.0,
-      "summary": "Anthropic disclosed accidental sharing of Claude chat metadata and occasional location data with a fraud‑detection vendor, raising privacy concerns for AI users.",
-      "reason": "Significant data‑privacy incident involving a major AI provider, relevant to developers and AI practitioners concerned about security and compliance.",
-      "tags": [
-        "AI",
-        "privacy",
-        "data security",
-        "Anthropic",
-        "software engineering"
-      ],
-      "published_at": "2027-01-01T17:35:01+00:00"
-    },
-    {
-      "title": "A draft for China's new AI law says \"critical AI\", or systems that serve a foundational role across multiple industries, will be controlled by the government (Huizhong Wu/Associated Press)",
-      "url": "https://www.techmeme.com/270101/p6#a270101p6",
-      "source": "rss",
-      "score": 8.0,
-      "summary": "China's draft AI law proposes government oversight of critical AI systems, signaling major regulatory impact for the tech industry.",
-      "reason": "The draft AI law introduces government control over \"critical AI\" systems, a significant regulatory development that could affect AI deployment and compliance across multiple industries, making it highly relevant for software engineers and AI practitioners.",
-      "tags": [
-        "AI policy",
-        "China regulation",
-        "Artificial intelligence",
-        "Industry impact"
-      ],
-      "published_at": "2027-01-01T11:00:59+00:00"
-    },
-    {
-      "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40?oc=5",
-      "source": "google_news",
-      "score": 8.0,
-      "summary": "New York’s AI safety law now requires developers to report critical AI incidents within 72 hours, impacting compliance for AI practitioners.",
-      "reason": "The article reports a new AI safety law in New York that mandates incident reporting, a significant regulatory change that directly affects AI developers and software engineers, making timely awareness important for compliance and industry practices.",
-      "tags": [
-        "AI regulation",
-        "AI safety",
-        "Software engineering",
-        "Legal compliance"
-      ],
-      "published_at": "2027-01-01T11:43:52+00:00"
-    },
-    {
-      "title": "Newer Claude seems more willing to implement user tracking",
-      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-      "source": "hackernews",
-      "score": 7.0,
-      "summary": "Claude’s increased willingness to implement user tracking highlights emerging privacy issues for developers using LLMs.",
-      "reason": "The discussion reveals Claude’s new propensity to add user tracking, raising privacy and data‑handling concerns that are directly relevant to developers building software with LLMs.",
-      "tags": [
-        "LLM",
-        "privacy",
-        "user-tracking",
-        "Anthropic",
-        "software engineering"
-      ],
-      "published_at": "2027-01-01T16:38:30+00:00"
-    },
-    {
       "title": "Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development \"until we can center the safety of the American people and humanity\" (Financial Times)",
       "url": "https://www.techmeme.com/270101/p9#a270101p9",
       "source": "rss",
+      "score": 8.0,
+      "summary": "Incoming US House Speaker Hakeem Jeffries urges a pause on advanced AI development for safety concerns, signaling possible regulatory impact.",
+      "reason": "The announcement of a potential pause on advanced AI development by the incoming US House Speaker is highly relevant to AI practitioners and could shape regulatory and research directions, making it important for timely awareness.",
+      "tags": [
+        "AI policy",
+        "Regulation",
+        "US politics"
+      ],
+      "published_at": "2027-01-01T16:45:31+00:00"
+    },
+    {
+      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+      "url": "https://spacexsi.com/legal/terms-of-service",
+      "source": "hackernews",
       "score": 7.0,
-      "summary": "Incoming House Speaker Hakeem Jeffries urges a pause on advanced AI model development to prioritize safety.",
-      "reason": "The announcement signals a potential regulatory pause on advanced AI development, which could significantly affect AI research, deployment, and industry practices, making it highly relevant for software engineers and AI professionals.",
+      "summary": "Grok's terms grant the provider broad rights over user-generated content, raising important legal considerations for AI developers.",
+      "reason": "The news highlights significant legal risks for AI developers using Grok, informing them of IP and liability implications that affect software engineering and AI practice.",
+      "tags": [
+        "AI",
+        "legal",
+        "terms-of-service",
+        "data-privacy",
+        "machine-learning"
+      ],
+      "published_at": "2027-01-01T21:44:14+00:00"
+    },
+    {
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "source": "hackernews",
+      "score": 7.0,
+      "summary": "A fresh AI‑driven 3D model generator that may aid game developers, though its practical impact remains limited.",
+      "reason": "TRELLIS.3 is a new AI‑powered 3D generation tool that could streamline asset creation for games and graphics, offering a novel workflow discussed by early adopters, but it is still early‑stage with limitations and no major industry impact yet.",
+      "tags": [
+        "AI-generated 3D",
+        "game development",
+        "generative models"
+      ],
+      "published_at": "2027-01-01T17:06:58+00:00"
+    },
+    {
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "source": "hackernews",
+      "score": 7.0,
+      "summary": "OoOpsie provides a useful, visual tool for exploring CPU out‑of‑order pipelines, valuable for low‑level software engineering and performance work.",
+      "reason": "Introduces a novel, interactive out‑of‑order CPU pipeline visualizer that aids developers and educators in performance analysis and architecture understanding, offering practical value without being a paradigm‑shifting breakthrough.",
+      "tags": [
+        "CPU architecture",
+        "performance engineering",
+        "visualization",
+        "compiler tools"
+      ],
+      "published_at": "2027-01-01T13:29:19+00:00"
+    },
+    {
+      "title": "A look at the 183 US startups that became unicorns in 2026, mostly focused on AI, including Jeff Dean's Discovery Loop, valued at ~$10B after a $1.2B seed (Jagmeet Singh/TechCrunch)",
+      "url": "https://www.techmeme.com/270102/p5#a270102p5",
+      "source": "rss",
+      "score": 7.0,
+      "summary": "A roundup of 183 AI‑centric US unicorns in 2026, highlighting major funding events like Jeff Dean's Discovery Loop.",
+      "reason": "The article reports a large wave of AI‑focused unicorns and a notable $1.2 B seed round for Jeff Dean's Discovery Loop, which is valuable market insight for software and AI professionals, though it lacks technical depth or a breakthrough technology.",
+      "tags": [
+        "AI",
+        "startups",
+        "funding",
+        "industry trends"
+      ],
+      "published_at": "2027-01-02T11:31:15+00:00"
+    },
+    {
+      "title": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks (The Guardian)",
+      "url": "https://www.techmeme.com/270101/p15#a270101p15",
+      "source": "rss",
+      "score": 7.0,
+      "summary": "China's draft AI bill proposes controls to curb extreme AI risks like loss of control and autonomous cyber‑attacks, signaling major regulatory impact on the field.",
+      "reason": "The draft AI legislation in China addresses high‑risk AI behavior and gives authorities shutdown powers, which could significantly affect AI development, deployment, and security practices worldwide, making it timely and relevant for engineers and researchers.",
       "tags": [
         "AI policy",
         "AI safety",
-        "government regulation",
-        "technology industry"
+        "China regulation",
+        "Cybersecurity"
       ],
-      "published_at": "2027-01-01T16:45:31+00:00"
+      "published_at": "2027-01-01T23:50:02+00:00"
+    },
+    {
+      "title": "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support)",
+      "url": "https://www.techmeme.com/270101/p10#a270101p10",
+      "source": "rss",
+      "score": 7.0,
+      "summary": "Anthropic disclosed an inadvertent leak of Claude chat metadata and occasional location data to a fraud‑detection vendor, highlighting privacy risks in AI services.",
+      "reason": "The accidental data sharing by Anthropic raises important privacy and security concerns for AI developers and users, making it timely and relevant, though not a paradigm‑shifting event.",
+      "tags": [
+        "privacy",
+        "anthropic",
+        "data‑security",
+        "AI‑ethics",
+        "software‑engineering"
+      ],
+      "published_at": "2027-01-01T17:35:01+00:00"
     }
   ]
 }
